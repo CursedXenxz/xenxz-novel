@@ -48,9 +48,9 @@ preview:
     - Library
     - Browse
     - History
-  caption: Concept illustration of the Xenxz Novel Reader library — plugins, local books and reading progress in one place.
-  image: ../../assets/screenshots/xenxz-library-concept.png
-  imageAlt: Concept illustration of a phone showing the Xenxz Novel Reader library with reading progress.
+  caption: The Xenxz Novel Reader library — plugins, local books and reading progress in one place.
+  image: ../../assets/screenshots/xenxz-library.png
+  imageAlt: Xenxz Novel Reader library showing saved novels with search and import.
   frame: arc
 highlights:
   - eyebrow: PLUGINS & LOCAL BOOKS
@@ -62,8 +62,8 @@ highlights:
       EPUB, PDF and MOBI files offline. Plugin novels and local books live on the same shelf,
       with history, downloads and progress kept together.
     graphic: flow
-    image: ../../assets/screenshots/xenxz-library-concept.png
-    imageAlt: Concept illustration of the Xenxz Novel Reader library.
+    image: ../../assets/screenshots/xenxz-library.png
+    imageAlt: Xenxz Novel Reader library with saved novels.
   - eyebrow: READ OR LISTEN
     title: |-
       A reader shaped
