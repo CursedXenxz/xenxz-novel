@@ -3,7 +3,7 @@
   "description": "Any LNReader-format repository works. Paste its plugins.min.json URL, enable it, and its plugins appear in the install list. Disable a repository any time without losing installed plugins.",
   "language": "text",
   "code": "Settings → Repositories → Add repository → paste URL",
-  "href": "https://xenxz-novel-reader.pages.dev/#plugins",
+  "href": "https://xznreader.pages.dev/#plugins",
   "order": 2,
   "package": "How repositories work"
 }

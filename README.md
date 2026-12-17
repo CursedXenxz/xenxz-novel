@@ -4,8 +4,8 @@ Official landing page for **Xenxz Novel Reader**, an Android novel reader with
 LNReader-compatible plugins, Bangla and English sources, local EPUB/PDF/MOBI
 books, themes and text-to-speech.
 
-Live site: https://xenxz-novel-reader.pages.dev
-APK download: https://xenxz-novel-reader.pages.dev/download/Xenxz-Novel-Reader-v1.0.10.apk
+Live site: https://xznreader.pages.dev
+APK download: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.0.10.apk
 
 Built with the [Landpack](https://github.com/lauroguedes/landpack) Astro
 template (MIT licence, see `LICENSE`) and Lumos for Astro. Template copyright
@@ -26,7 +26,7 @@ Content lives in `src/content/` (`project/main.yaml`, `features/`, `steps/`,
 ## Build
 
 ```sh
-PUBLIC_SITE_URL=https://xenxz-novel-reader.pages.dev npm run build
+PUBLIC_SITE_URL=https://xznreader.pages.dev npm run build
 npm run seo:check
 ```
 
@@ -42,13 +42,13 @@ attachment disposition for `/download/*`.
 
 ## Deploy
 
-Cloudflare Pages project `xenxz-novel-reader`, connected to this GitHub
+Cloudflare Pages project `xznreader`, connected to this GitHub
 repository: every push to `main` builds and deploys automatically.
 
 - Production branch: `main`
 - Build command: `npm run build`
 - Build output directory: `dist`
-- Environment variables: `PUBLIC_SITE_URL=https://xenxz-novel-reader.pages.dev`,
+- Environment variables: `PUBLIC_SITE_URL=https://xznreader.pages.dev`,
   `NODE_VERSION=22`
 
 ## Credits

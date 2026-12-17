@@ -3,7 +3,7 @@
   "description": "No plugin needed for books you already own. Import EPUB, PDF or MOBI files and read them fully offline, with the same themes, progress and TTS.",
   "language": "text",
   "code": "Library → add a local book (EPUB, PDF or MOBI)",
-  "href": "https://xenxz-novel-reader.pages.dev/#features",
+  "href": "https://xznreader.pages.dev/#features",
   "order": 3,
   "package": "Reader features"
 }
