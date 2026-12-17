@@ -40,6 +40,14 @@ const project = (await getEntry("project", "main"))?.data;
           >
             Plugins{" "}
           </Button>
+          <Button
+            element="link"
+            variant="link"
+            href={project.authorUrl}
+            arrow="up-right"
+          >
+            GitHub{" "}
+          </Button>
           {project.demo && (
             <Button
               element="link"
