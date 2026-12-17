@@ -6,7 +6,7 @@ const env = loadEnv(process.env.NODE_ENV || "production", process.cwd(), "PUBLIC
 import { isNoindexRoute } from "./src/utils/seo.ts";
 
 export default defineConfig({
-  site: process.env.PUBLIC_SITE_URL || env.PUBLIC_SITE_URL || "https://example.com",
+  site: process.env.PUBLIC_SITE_URL || env.PUBLIC_SITE_URL || "https://xznreader.pages.dev",
   devToolbar: { enabled: false },
   integrations: [
     sitemap({
