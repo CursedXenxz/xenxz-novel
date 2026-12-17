@@ -6,7 +6,6 @@ import Heading from "@/components/Typography/Heading.astro";
 import Paragraph from "@/components/Typography/Paragraph.astro";
 import Button from "@/components/Button.astro";
 import ButtonWrapper from "@/components/Wrapper/ButtonWrapper.astro";
-import ContentCommand from "./ContentCommand.astro";
 import GraphicStamp from "@/components/Graphic/GraphicStamp.astro";
 import GraphicProjectPreview from "@/components/Graphic/GraphicProjectPreview.astro";
 interface Props {
@@ -33,9 +32,6 @@ const { render = true, project } = Astro.props;
     <Paragraph variant="large" maxWidth={49} class="project-hero_intro"
       >{project.intro}</Paragraph
     >
-    <div class="project-hero_command">
-      <ContentCommand command={project.command} />
-    </div>
     <ButtonWrapper
       ><Button element="link" href="/api/download" download arrow="right"
         >Download APK (.apk)</Button
