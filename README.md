@@ -1,7 +1,7 @@
 # Xenxz Novel Reader — website
 
 Official landing page for **Xenxz Novel Reader**, an Android novel reader with
-LNReader-compatible plugins, Bangla and English sources, local EPUB/PDF/MOBI
+LNReader-compatible plugins and community sources, local EPUB/PDF/MOBI
 books, themes and text-to-speech.
 
 Live site: https://xznreader.pages.dev

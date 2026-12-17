@@ -2,7 +2,7 @@ name: Xenxz Novel Reader
 shortName: Xenxz
 description:
   Xenxz Novel Reader is an Android novel reader with LNReader-compatible plugins,
-  Bangla and English sources, local EPUB, PDF and MOBI books, themes and text-to-speech.
+  community plugin sources, local EPUB, PDF and MOBI books, themes and text-to-speech.
 eyebrow: ANDROID NOVEL READER · V1.0.10
 headline: Your novels.
 headlineAccent: Your reader.
@@ -17,8 +17,8 @@ stats:
   - value: v1.0.10
     label: Latest release · 18.1 MB APK
     href: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.0.10.apk
-  - value: Bangla + English
-    label: Plugin languages on by default
+  - value: Plugin repositories
+    label: Add sources by URL
   - value: EPUB · PDF · MOBI
     label: Local books, fully offline
   - value: Text-to-speech

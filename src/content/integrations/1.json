@@ -1,6 +1,6 @@
 {
   "title": "Cursed Bangla",
-  "description": "Pre-added in the app, so Bangla and English sources from the Cursed Bangla repository are ready on first launch. To add it again manually, paste this URL in Settings, then Repositories, then Add repository.",
+  "description": "Pre-added in the app, so its sources are ready on first launch. To add it again manually, paste this URL in Settings, then Repositories, then Add repository.",
   "language": "text",
   "code": "https://raw.githubusercontent.com/CursedXenxz/cursed-bangla-plugins/plugins/.dist/plugins.min.json",
   "href": "https://github.com/CursedXenxz/cursed-bangla-plugins",
