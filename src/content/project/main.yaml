@@ -17,8 +17,8 @@ stats:
   - value: v1.0.10
     label: Latest release · 18.1 MB APK
     href: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.0.10.apk
-  - value: Plugin repositories
-    label: Add sources by URL
+  - value: __DOWNLOADS__
+    label: APK downloads so far
   - value: EPUB · PDF · MOBI
     label: Local books, fully offline
   - value: Text-to-speech

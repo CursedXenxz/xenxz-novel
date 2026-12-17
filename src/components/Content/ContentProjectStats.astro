@@ -27,6 +27,8 @@ const { render = true, stats } = Astro.props;
               >
                 {stat.value}
               </Button>
+            ) : stat.value === "__DOWNLOADS__" ? (
+              <span data-download-count>19</span>
             ) : (
               stat.value
             )}

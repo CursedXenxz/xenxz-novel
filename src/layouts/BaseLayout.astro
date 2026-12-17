@@ -47,5 +47,15 @@ const { theme = "light", overlap = false, ...seo } = Astro.props;
     </main>
     <Footer />
     <ScrollBlur />
+    <script is:inline>
+      fetch("/api/download-count")
+        .then((r) => r.json())
+        .then((d) => {
+          document
+            .querySelectorAll("[data-download-count]")
+            .forEach((el) => (el.textContent = d.count.toLocaleString()));
+        })
+        .catch(() => {});
+    </script>
   </body>
 </html>

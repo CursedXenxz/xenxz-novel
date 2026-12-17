@@ -2,5 +2,8 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "xznreader",
   "compatibility_date": "2026-08-13",
-  "pages_build_output_dir": "./dist"
+  "pages_build_output_dir": "./dist",
+  "kv_namespaces": [
+    { "binding": "DOWNLOADS", "id": "418c1e34f1944411ba7a9d00c8b66b1c" }
+  ]
 }
