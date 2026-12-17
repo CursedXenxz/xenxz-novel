@@ -1,11 +1,9 @@
 {
-  "title": "Laravel",
-  "description": "Install socialiteproviders/openidconnect and add the configuration shown above to config/services.php. Use the redirect and callback excerpts in separate controller actions with Laravel\u2019s web middleware. Match the returned subject and issuer to a local account before signing the user in.",
-  "language": "php",
-  "code": "// config/services.php \u2014 add this entry to the returned array:\n'openidconnect' => [\n    'base_url'      => env('SSO_ISSUER'),\n    'client_id'     => env('SSO_CLIENT_ID'),\n    'client_secret' => env('SSO_CLIENT_SECRET'),\n    'redirect'      => env('SSO_REDIRECT_URI'),\n],\n\n// In your controllers: use Laravel\\Socialite\\Facades\\Socialite;\n\n// Login action:\nreturn Socialite::driver('openidconnect')->redirect();\n\n// Callback action:\n$identity = Socialite::driver('openidconnect')->user();\n$subject = $identity->getId();",
-  "href": "https://laravel-sso.lauroguedes.dev/docs/integrating/openid-connect",
+  "title": "Cursed Bangla",
+  "description": "Pre-added in the app, so Bangla and English sources from the Cursed Bangla repository are ready on first launch. To add it again manually, paste this URL in Settings, then Repositories, then Add repository.",
+  "language": "text",
+  "code": "https://raw.githubusercontent.com/CursedXenxz/cursed-bangla-plugins/plugins/.dist/plugins.min.json",
+  "href": "https://github.com/CursedXenxz/cursed-bangla-plugins",
   "order": 0,
-  "icon": "laravel",
-  "package": "socialiteproviders/openidconnect",
-  "source": "https://socialiteproviders.com/OpenIDConnect/"
+  "package": "Cursed Bangla repository"
 }

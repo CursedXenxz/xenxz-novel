@@ -53,15 +53,15 @@ const [features, steps] = await Promise.all([
                 variant="link"
                 href="/#get-started"
               >
-                Installation
+                Install
               </Button>
               <Button
                 element="link"
                 variant="link"
                 arrow="up-right"
-                href={project.docs}
+                href="/#plugins"
               >
-                Documentation
+                Plugins
               </Button>
             </>
           </nav>
@@ -108,11 +108,11 @@ const [features, steps] = await Promise.all([
                 href={project.repository}
                 emphasis="secondary"
                 class="nav_github"
-                aria-label="GitHub"
+                aria-label="Cursed Bangla plugins repository on GitHub"
               >
                 <>
                   <GraphicStar />
-                  <span>GitHub</span>
+                  <span>Plugins repo</span>
                 </>
               </Button>
               <button
@@ -164,16 +164,15 @@ const [features, steps] = await Promise.all([
             href="/#get-started"
             data-modal-close
           >
-            Installation
+            Install
           </Button>
           <Button
             element="link"
             variant="link"
-            href={project.docs}
-            arrow="up-right"
-            data-modal-close
-          >
-            Documentation
+            href="/#plugins"
+              data-modal-close
+            >
+              Plugins
           </Button>
           {project.demo && (
             <Button
@@ -193,7 +192,7 @@ const [features, steps] = await Promise.all([
             data-modal-close
           >
             <GraphicStar />
-            GitHub
+            Plugins repo
           </Button>
         </nav>
       </Modal>

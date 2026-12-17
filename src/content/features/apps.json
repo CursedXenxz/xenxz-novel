@@ -1,6 +1,0 @@
-{
-  "icon": "apps",
-  "title": "Applications",
-  "description": "Every application gets its own credentials, redirect URIs and scopes. Secrets hashed, redirects matched exactly.",
-  "order": 2
-}

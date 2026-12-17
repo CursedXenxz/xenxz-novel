@@ -1,13 +1,13 @@
 /* 1. Design tokens */
 :root {
   /* Swatches */
-  --light-100: #fcfbf9;
-  --light-200: #f3f2ef;
-  --light-300: #e9e7e3;
-  --dark-700: #343538;
-  --dark-800: #222326;
-  --dark-900: #191a1d;
-  --brand-500: #c43d30;
+  --light-100: #faf8fc;
+  --light-200: #f1ebf7;
+  --light-300: #e4d9f0;
+  --dark-700: #2a1f3d;
+  --dark-800: #171120;
+  --dark-900: #0d0a12;
+  --brand-500: #6d28a8;
   --accent-family: Georgia, "Times New Roman", serif;
   --success: #18834b;
   --font-code: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -301,7 +301,7 @@
   --code-background: #202226;
   --code-text: #e5e7eb;
 
-  --brand-500: #f0887c;
+  --brand-500: #c4a1e8;
   --success: #65d69a;
   --brand-text: var(--dark-900);
   --background: var(--dark-900);

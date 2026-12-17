@@ -5,7 +5,6 @@ import ContentWrapper from "@/components/Wrapper/ContentWrapper.astro";
 import Heading from "@/components/Typography/Heading.astro";
 import Paragraph from "@/components/Typography/Paragraph.astro";
 import ButtonWrapper from "@/components/Wrapper/ButtonWrapper.astro";
-import GraphicStar from "@/components/Graphic/GraphicStar.astro";
 import Button from "@/components/Button.astro";
 import GraphicMark from "@/components/Graphic/GraphicMark.astro";
 interface Props {
@@ -16,7 +15,7 @@ interface Props {
   /** Whether the page has an installation section. */
   hasSteps?: boolean;
 }
-const { render = true, project, hasSteps = true } = Astro.props;
+const { render = true, project } = Astro.props;
 ---
 
 <Section render={render && !!project} class="project-cta_wrap" theme="dark"
@@ -25,10 +24,11 @@ const { render = true, project, hasSteps = true } = Astro.props;
     ><Paragraph>{project.ctaIntro}</Paragraph><ButtonWrapper
       ><Button
         element="link"
-        href={hasSteps ? "#get-started" : project.docs}
-        arrow="right">Get started</Button
-      ><Button element="link" href={project.repository} emphasis="secondary"
-        ><GraphicStar /> Star on GitHub</Button
+        href="/download/Xenxz-Novel-Reader-v1.0.9.apk"
+        download
+        arrow="right">Download APK (.apk)</Button
+      ><Button element="link" href="#plugins" emphasis="secondary"
+        >Explore plugins</Button
       ></ButtonWrapper
     ></ContentWrapper
   ></Section

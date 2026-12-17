@@ -1,0 +1,6 @@
+{
+  "icon": "users",
+  "title": "Tracker sync",
+  "description": "Sync progress with AniList and MyAnimeList using your own free API client ID, entered in Settings, then Trackers.",
+  "order": 7
+}

@@ -1,6 +1,0 @@
-{
-  "icon": "activity",
-  "title": "Sessions & audit",
-  "description": "Revoke sessions and tokens. See who did what, from where, and when.",
-  "order": 6
-}

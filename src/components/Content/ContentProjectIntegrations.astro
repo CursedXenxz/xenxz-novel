@@ -6,13 +6,6 @@ import Heading from "@/components/Typography/Heading.astro";
 import Paragraph from "@/components/Typography/Paragraph.astro";
 import Button from "@/components/Button.astro";
 import Tabs from "@/components/Interactive/Tabs.astro";
-import Icon from "@/components/Media/Icon.astro";
-import laravel from "@/assets/icons/brands/laravel.svg";
-import nodejs from "@/assets/icons/brands/nodejs.svg";
-import python from "@/assets/icons/brands/python.svg";
-import go from "@/assets/icons/brands/go.svg";
-import openid from "@/assets/icons/brands/openid.svg";
-const brandIcons = { laravel, nodejs, python, go, openid };
 import TabLink from "@/components/Interactive/TabLink.astro";
 interface Props {
   /** Set to `false` to skip rendering this component and its children. */
@@ -33,7 +26,7 @@ const { render = true, heading, description, integrations } = Astro.props;
       <>
         <ContentWrapper centered>
           <>
-            <span class="project-integrations_label">SPEAKS YOUR LANGUAGE</span>
+            <span class="project-integrations_label">PLUGINS & REPOSITORIES</span>
             <Heading variant="h2">{heading}</Heading>
             <Paragraph maxWidth={63}>{description}</Paragraph>
           </>
@@ -42,10 +35,6 @@ const { render = true, heading, description, integrations } = Astro.props;
           <Fragment slot="links">
             {integrations.map(({ data }) => (
               <TabLink data-tab-label={data.title}>
-                <Icon
-                  src={brandIcons[data.icon ?? "openid"]}
-                  class="project-integrations_icon"
-                />
                 {data.title}
               </TabLink>
             ))}
@@ -54,7 +43,7 @@ const { render = true, heading, description, integrations } = Astro.props;
             <div class="project-integrations_panel">
               <div class="project-integrations_bar">
                 <span>{data.title}</span>
-                <span>CLIENT SETUP</span>
+                <span>REPOSITORY</span>
               </div>
               <Code
                 code={data.code}

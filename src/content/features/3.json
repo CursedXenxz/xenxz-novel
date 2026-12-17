@@ -1,0 +1,6 @@
+{
+  "icon": "activity",
+  "title": "Listen with TTS",
+  "description": "Full text-to-speech with speed that stays where you set it, a device voice picker, and pronunciation editing for names that never sound right.",
+  "order": 2
+}

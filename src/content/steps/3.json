@@ -1,6 +1,6 @@
 {
-  "title": "Bring identity online",
-  "description": "Signing keys, platform roles, your first administrator, and the endpoints your applications need.",
-  "command": "php artisan sso:install",
+  "title": "Add your sources",
+  "description": "The Cursed Bangla repository is pre-added. For more sources, open Settings, then Repositories, and paste a repository URL.",
+  "command": "https://raw.githubusercontent.com/CursedXenxz/cursed-bangla-plugins/plugins/.dist/plugins.min.json",
   "order": 2
 }

@@ -1,0 +1,6 @@
+{
+  "icon": "book",
+  "title": "Local books, offline",
+  "description": "Open your own EPUB, PDF and MOBI files with no connection at all. Local books sit in the same library as plugin novels.",
+  "order": 1
+}

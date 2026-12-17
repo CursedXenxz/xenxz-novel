@@ -30,3 +30,11 @@ pnpm-debug.log*
 # local browser verification
 .playwright-cli/
 output/playwright/
+
+# release APKs are ignored except the one hosted on the website,
+# which must be committed so the Cloudflare Git build can serve it
+*.apk
+!public/download/*.apk
+
+# local deploy bundles
+/xenxz-site-dist.zip

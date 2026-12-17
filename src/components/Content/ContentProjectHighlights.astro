@@ -1,5 +1,4 @@
 ---
-import GraphicSsoFlow from "@/components/Graphic/GraphicSsoFlow.astro";
 import BrowserFrame from "@/components/Media/BrowserFrame.astro";
 import ThemeImage from "@/components/Media/ThemeImage.astro";
 import type { CollectionEntry } from "astro:content";
@@ -32,14 +31,9 @@ const { render = true, highlights } = Astro.props;
             class:list={[
               "project-highlights_visual",
               item.image && "screenshot",
-              item.graphic === "flow" && "flow",
             ]}
-            role={item.image || item.graphic === "flow" ? undefined : "img"}
-            aria-label={
-              item.image || item.graphic === "flow"
-                ? undefined
-                : "Application roles are isolated: one application’s permissions are not shared with another."
-            }
+            role={item.image ? undefined : "img"}
+            aria-label={item.image ? undefined : item.description}
           >
             {item.image ? (
               <BrowserFrame>
@@ -52,33 +46,13 @@ const { render = true, highlights } = Astro.props;
                   class="project-highlights_screenshot"
                 />
               </BrowserFrame>
-            ) : item.graphic === "flow" ? (
-              <GraphicSsoFlow />
             ) : (
               <div class="project-highlights_roles">
                 <div class="project-highlights_rolehead">
-                  <span>Application permissions</span>
-                  <span>♧ &nbsp; Isolated</span>
+                  <span>Xenxz Novel Reader</span>
+                  <span>Android</span>
                 </div>
-                <div>
-                  <span>ACME DASHBOARD</span>
-                  <span>ROLE</span>
-                </div>
-                <div>
-                  <span>Alex Morgan</span>
-                  <b>Administrator</b>
-                </div>
-                <div>
-                  <span>Jamie Chen</span>
-                  <b>Developer</b>
-                </div>
-                <div>
-                  <span>Sam Rivera</span>
-                  <b>Member</b>
-                </div>
-                <footer>
-                  ✓ &nbsp; Only this application’s roles appear in its tokens.
-                </footer>
+                <footer>{item.description}</footer>
               </div>
             )}
           </div>

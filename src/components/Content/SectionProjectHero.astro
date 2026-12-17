@@ -37,18 +37,17 @@ const { render = true, project } = Astro.props;
       <ContentCommand command={project.command} />
     </div>
     <ButtonWrapper
-      ><Button element="link" href={project.docs} arrow="up-right"
-        >Read the docs</Button
+      ><Button element="link" href="/download/Xenxz-Novel-Reader-v1.0.9.apk" download arrow="right"
+        >Download APK (.apk)</Button
       ><Button
-        render={!!project.demo}
         element="link"
-        href={project.demo}
+        href="#plugins"
         emphasis="secondary"
-        arrow="right">Explore the demo</Button
+        arrow="right">Explore plugins</Button
       ></ButtonWrapper
     >
     <span class="project-hero_license"
-      >Free to use. {project.license} licensed. Entirely yours.</span
+      >Latest release v1.0.9 · 18.1 MB · Android APK (.apk)</span
     >
     {
       project.stamp && (
