@@ -5,7 +5,7 @@ LNReader-compatible plugins and community sources, local EPUB/PDF/MOBI
 books, themes and text-to-speech.
 
 Live site: https://xznreader.pages.dev
-APK download: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.2.1.apk
+APK download: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.2.2.apk
 
 Built with the [Landpack](https://github.com/lauroguedes/landpack) Astro
 template (MIT licence, see `LICENSE`) and Lumos for Astro. Template copyright
@@ -33,7 +33,7 @@ npm run seo:check
 ## APK hosting
 
 The release APK is served from `public/download/` at
-`/download/Xenxz-Novel-Reader-v1.2.1.apk` and is committed to this repo so
+`/download/Xenxz-Novel-Reader-v1.2.2.apk` and is committed to this repo so
 the Cloudflare Git build can serve it (other `*.apk` files stay gitignored).
 For a new version, replace the `.apk` in `public/download/`, update every
 version/size string and download link (hero, footer, FAQ, steps,
