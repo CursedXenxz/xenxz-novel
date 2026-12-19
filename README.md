@@ -5,7 +5,7 @@ LNReader-compatible plugins and community sources, local EPUB/PDF/MOBI
 books, themes and text-to-speech.
 
 Live site: https://xznreader.pages.dev
-APK download: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.0.13.apk
+APK download: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.0.19.apk
 
 Built with the [Landpack](https://github.com/lauroguedes/landpack) Astro
 template (MIT licence, see `LICENSE`) and Lumos for Astro. Template copyright
@@ -33,12 +33,57 @@ npm run seo:check
 ## APK hosting
 
 The release APK is served from `public/download/` at
-`/download/Xenxz-Novel-Reader-v1.0.13.apk` and is committed to this repo so
+`/download/Xenxz-Novel-Reader-v1.0.19.apk` and is committed to this repo so
 the Cloudflare Git build can serve it (other `*.apk` files stay gitignored).
-For a new version, replace the `.apk` in `public/download/` and update the
-version/size strings in `src/content/project/main.yaml` and the download
-links. `public/_headers` sets the Android package content type and
+For a new version, replace the `.apk` in `public/download/`, update every
+version/size string and download link (hero, footer, FAQ, steps,
+`src/content/project/main.yaml`, `functions/api/download.js`, and this
+README), and bump `public/update.json` (`versionName`, `versionCode`,
+`downloadUrl`, `notes`) in the same commit — the in-app update message
+reads that file, so it must never point at an APK that is not on the site
+yet. `public/_headers` sets the Android package content type and
 attachment disposition for `/download/*`.
+
+## Announcements (message to all app users)
+
+The app (v1.0.14+) checks `public/announcement.json`, served at
+`/announcement.json`, on open and about hourly in the background. To
+send a message to everyone using the app, edit that file, commit and
+push — no new APK needed:
+
+```json
+{
+  "id": "2026-12-19-hello",
+  "title": "Hello",
+  "message": "Text shown to every user, in any language.",
+  "buttonText": "Join",
+  "buttonUrl": "https://t.me/example",
+  "expiresAt": "2026-12-31",
+  "enabled": true
+}
+```
+
+- `id` must be new/unique for every message — each id shows once per
+  user (one notification + one in-app dialog). Reusing an id will not
+  re-show it to anyone who already dismissed it.
+- `title` and `message` are required in practice (`title` falls back
+  to "Announcement"); keep the title short, the message scrolls.
+- `buttonText` + `buttonUrl` are optional; the URL must be `https://`
+  or the button is dropped.
+- `expiresAt` is optional: an ISO date (`2026-12-31`, valid through
+  that day UTC) or datetime (`2026-12-31T18:00:00Z`).
+- Set `"enabled": false` (or let it expire) to withdraw/stop a
+  message. The placeholder in the repo is disabled, so nothing shows.
+
+Delivery: messages also go out as instant push (Firebase Cloud
+Messaging, topic `announcements`) — send a **data** message with
+fields `id`, `title`, `message` and optionally `buttonText`,
+`buttonUrl`, `expiresAt`, using the same `id` as in
+`announcement.json`. Push and the file check dedup by `id`, so users
+see one notification + one dialog either way. The file check (on
+open, ~15-minute throttle; hourly in the background) is the backup
+if push is delayed by Android battery saving. Turning announcements
+off in the app unsubscribes from the topic and stops the checks.
 
 ## Deploy
 

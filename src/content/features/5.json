@@ -1,6 +1,6 @@
 {
   "icon": "apps",
   "title": "Library & downloads",
-  "description": "Categories, history, a download queue, update checks for your library, and one-tap plugin updates with Update all.",
+  "description": "Sort and filter your library, multi-select for bulk actions, categories and history, download progress in notifications, a storage manager, and one-tap plugin updates with Update all.",
   "order": 4
 }

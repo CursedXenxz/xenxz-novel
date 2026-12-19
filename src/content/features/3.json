@@ -1,6 +1,6 @@
 {
   "icon": "activity",
   "title": "Listen with TTS",
-  "description": "Full text-to-speech with speed that stays where you set it, a device voice picker, and pronunciation editing for names that never sound right.",
+  "description": "Full text-to-speech with media controls showing cover art and progress, speed that stays where you set it, a device voice picker, and pronunciation editing — including silent entries for symbols you never want spoken.",
   "order": 2
 }

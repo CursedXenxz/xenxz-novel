@@ -1,6 +1,6 @@
 {
   "icon": "users",
-  "title": "Tracker sync",
-  "description": "Sync progress with AniList and MyAnimeList using your own free API client ID, entered in Settings, then Trackers.",
+  "title": "Leaderboard & sync",
+  "description": "Optional username account for the realtime Leaderboard — preset or uploaded avatars, display names, chapters, reading time and streak — plus AniList and MyAnimeList sync. Announcements arrive in-app too.",
   "order": 7
 }
