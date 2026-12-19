@@ -3,20 +3,20 @@ shortName: Xenxz
 description:
   Xenxz Novel Reader is an Android novel reader with LNReader-compatible plugins,
   community plugin sources, local EPUB, PDF and MOBI books, themes and text-to-speech.
-eyebrow: ANDROID NOVEL READER · V1.2.3
+eyebrow: ANDROID NOVEL READER · V1.2.4
 headline: Your novels.
 headlineAccent: Your reader.
 intro: Read from community plugin sources or your own local books, shape every detail of the reading experience, and keep your library on your device. Download the Android APK and start reading in minutes.
 command: https://raw.githubusercontent.com/CursedXenxz/cursed-bangla-plugins/plugins/.dist/plugins.min.json
 repository: https://github.com/CursedXenxz/cursed-bangla-plugins
 docs: https://xznreader.pages.dev/#plugins
-license: v1.2.3
+license: v1.2.4
 author: Xenxz
 authorUrl: https://github.com/CursedXenxz
 stats:
-  - value: v1.2.3
-    label: Latest release · 23.7 MB APK
-    href: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.2.3.apk
+  - value: v1.2.4
+    label: Latest release · 23.8 MB APK
+    href: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.2.4.apk
   - value: __DOWNLOADS__
     label: APK downloads so far
   - value: EPUB · PDF · MOBI
@@ -26,7 +26,7 @@ stats:
 featuresHeading: |-
   Everything a reader needs.
   Nothing it doesn't.
-featuresIntro: Plugin sources and local books in one library, a reader you can tune to your eyes, listening built in, cool glass headers with smoother scrolling, and an optional Leaderboard you can view without logging in — no account required to start reading.
+featuresIntro: Plugin sources and local books in one library, a reader you can tune to your eyes, listening built in, cool glass headers, smoother reading with next-chapter prefetch, smart Library filters and a reading streak widget, and an optional Leaderboard you can view without logging in — no account required to start reading.
 setupHeading: Download. Install. Read.
 setupIntro: Three steps from this page to your first chapter. The APK is hosted right here, so the download always matches the version shown on this site.
 setupNote:
@@ -36,10 +36,10 @@ setupNote:
 integrationsHeading: Plugins & repositories.
 integrationsIntro:
   Xenxz Novel Reader runs LNReader-compatible plugins. The Cursed Bangla repository is
-  pre-added, the official LNReader repository is one tap away, and you can add any other
+  and the official LNReader repository are both pre-added, and you can add any other
   repository by pasting its URL in Settings, then Repositories.
 ctaHeading: Start reading tonight.
-ctaIntro: Download Xenxz Novel Reader v1.2.3 (23.7 MB .apk), add your sources, and pick up your next chapter where you left off.
+ctaIntro: Download Xenxz Novel Reader v1.2.4 (23.8 MB .apk), add your sources, and pick up your next chapter where you left off.
 preview:
   address: xznreader.pages.dev
   title: Your library
@@ -84,9 +84,9 @@ faqIntro: From installing the APK to adding plugin sources — the answers befor
 stamp:
   enabled: true
   ringText: XENXZ NOVEL READER · ANDROID ·
-  title: Download v1.2.3
-  label: Download the Xenxz Novel Reader v1.2.3 APK
-  href: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.2.3.apk
+  title: Download v1.2.4
+  label: Download the Xenxz Novel Reader v1.2.4 APK
+  href: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.2.4.apk
 seo:
   image: /og-image.jpg
   imageAlt: Xenxz Novel Reader — Your novels. Your reader. Android novel reader with plugins, local books and text-to-speech.
