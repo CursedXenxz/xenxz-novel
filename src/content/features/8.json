@@ -1,6 +1,6 @@
 {
   "icon": "users",
   "title": "Leaderboard & sync",
-  "description": "Optional username account for the realtime Leaderboard — preset or uploaded avatars, display names, chapters, reading time and streak — plus AniList and MyAnimeList sync. Announcements arrive in-app too.",
+  "description": "Optional username account for the Leaderboard \u2014 preset or uploaded avatars, display names, chapters, reading time and streak, updated every 30 minutes \u2014 plus AniList and MyAnimeList sync and LNReader backup import.",
   "order": 7
 }
