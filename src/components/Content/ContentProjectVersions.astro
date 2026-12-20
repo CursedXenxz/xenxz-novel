@@ -1,0 +1,147 @@
+---
+import type { CollectionEntry } from "astro:content";
+import Button from "@/components/Button.astro";
+import ContentWrapper from "@/components/Wrapper/ContentWrapper.astro";
+import Heading from "@/components/Typography/Heading.astro";
+import Paragraph from "@/components/Typography/Paragraph.astro";
+interface Props {
+  /** Set to `false` to skip rendering this component and its children. */
+  render?: boolean;
+  /** Version entries from the collection, newest first. */
+  versions: CollectionEntry<"versions">[];
+}
+const { render = true, versions } = Astro.props;
+const sizeMb = (bytes: number) => `${(bytes / 1_000_000).toFixed(1)} MB`;
+---
+
+{
+  render && versions.length > 0 && (
+    <div class="project-versions_wrap">
+      <ContentWrapper>
+        <>
+          <span class="project-versions_label">VERSION HISTORY</span>
+          <Heading variant="h2" class="project-versions_heading">
+            Old versions stay here.
+          </Heading>
+          <Paragraph class="project-versions_intro" maxWidth={55}>
+            Every version published on this website stays downloadable, with
+            what changed in it. The newest release is always on the home page
+            — these are here if you ever need to go back. Old-version
+            downloads are direct files and are not added to the download
+            counter. Android will not install an older version over a newer
+            one, so back up first if you ever downgrade.
+          </Paragraph>
+        </>
+      </ContentWrapper>
+      <div class="project-versions_list">
+        {versions.map(({ data: version }) => (
+          <article
+            class:list={[
+              "project-versions_item",
+              version.latest && "latest",
+            ]}
+          >
+            <div class="project-versions_meta">
+              <Heading tag="h3" variant="h5">
+                v{version.version}
+                {version.latest && (
+                  <span class="project-versions_badge">Latest</span>
+                )}
+              </Heading>
+              <Paragraph variant="small" class="project-versions_date">
+                {version.date} · {sizeMb(version.sizeBytes)} APK
+              </Paragraph>
+              <Button
+                element="link"
+                href={`/download/${version.file}`}
+                emphasis={version.latest ? "primary" : "secondary"}
+                class="project-versions_download"
+                aria-label={`Download Xenxz Novel Reader v${version.version} APK`}
+              >
+                Download v{version.version}
+              </Button>
+            </div>
+            <ul class="project-versions_features">
+              {version.features.map((feature) => (
+                <li>{feature}</li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+    </div>
+  )
+}
+<style is:global>
+  @layer components {
+    .project-versions_wrap {
+      width: 100%;
+      & .project-versions_label {
+        font: 0.65rem var(--font-code);
+        letter-spacing: 0.12em;
+        color: var(--brand-500);
+      }
+      & .project-versions_heading {
+        margin-top: 1.2rem;
+      }
+      & .project-versions_intro {
+        color: var(--text-2);
+      }
+      & .project-versions_list {
+        margin-top: 3rem;
+      }
+      & .project-versions_item {
+        display: grid;
+        grid-template-columns: 0.7fr 1.3fr;
+        gap: 1rem 3.5rem;
+        padding: 2rem 1.5rem;
+        border-top: var(--border-width) solid var(--border);
+        &.latest {
+          background: color-mix(in lab, var(--brand-500) 8%, transparent);
+          border: var(--border-width) solid
+            color-mix(in lab, var(--brand-500) 45%, transparent);
+          border-radius: var(--radius-main);
+        }
+      }
+      & .project-versions_badge {
+        display: inline-block;
+        vertical-align: middle;
+        margin-left: 0.6rem;
+        padding: 0.15rem 0.6rem;
+        border-radius: var(--radius-round);
+        background: var(--brand-500);
+        color: var(--brand-text);
+        font-size: 0.65rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      & .project-versions_date {
+        color: var(--text-2);
+        margin: 0.5rem 0 1.2rem;
+      }
+      & .project-versions_download {
+        font-size: 0.8rem;
+      }
+      & .project-versions_features {
+        margin: 0;
+        padding-left: 1.1rem;
+        color: var(--text-2);
+        font-size: 0.9rem;
+        line-height: 1.55;
+        & li + li {
+          margin-top: 0.45rem;
+        }
+        & li::marker {
+          color: var(--brand-500);
+        }
+      }
+      @media (width < 48rem) {
+        & .project-versions_item {
+          grid-template-columns: 1fr;
+          padding-inline: 1rem;
+        }
+      }
+    }
+  }
+</style>

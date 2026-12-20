@@ -1,0 +1,19 @@
+---
+import { getCollection } from "astro:content";
+import Layout from "@/layouts/BaseLayout.astro";
+import Section from "@/components/Wrapper/Section.astro";
+import ContentProjectVersions from "@/components/Content/ContentProjectVersions.astro";
+const versions = (await getCollection("versions")).sort(
+  (a, b) => b.data.versionCode - a.data.versionCode,
+);
+---
+
+<Layout
+  title="Old versions"
+  description="Download previous versions of Xenxz Novel Reader and see what changed in each release. The latest version is always on the home page."
+>
+  <!-- Version history -->
+  <Section id="versions">
+    <ContentProjectVersions versions={versions} />
+  </Section>
+</Layout>

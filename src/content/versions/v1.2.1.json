@@ -1,0 +1,15 @@
+{
+  "version": "1.2.1",
+  "versionCode": 26,
+  "date": "19 December 2026",
+  "sizeBytes": 23700082,
+  "latest": false,
+  "file": "Xenxz-Novel-Reader-v1.2.1.apk",
+  "features": [
+    "Every Settings screen redesigned with section cards, icon rows and pill controls.",
+    "Storage manager with a total bar, per-novel sizes and accurate cache numbers.",
+    "Reader settings with font cards in each typeface and theme swatches in their real colours.",
+    "Leaderboard accounts moved to the new server with a recovery code for forgot-password — register again once and save your recovery code.",
+    "Sharper avatar photos on the Leaderboard."
+  ]
+}

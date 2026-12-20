@@ -1,0 +1,14 @@
+{
+  "version": "1.0.9",
+  "versionCode": 13,
+  "date": "17 December 2026",
+  "sizeBytes": 18941158,
+  "latest": false,
+  "file": "Xenxz-Novel-Reader-v1.0.9.apk",
+  "features": [
+    "First version published on this website.",
+    "Novel page header with the cover blurred behind the title.",
+    "Repositories managed in Settings, with plugin update checks on app open.",
+    "Browse shows installed plugins, with Search all and Downloads at the top."
+  ]
+}

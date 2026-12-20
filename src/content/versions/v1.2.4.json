@@ -1,0 +1,16 @@
+{
+  "version": "1.2.4",
+  "versionCode": 29,
+  "date": "19 December 2026",
+  "sizeBytes": 23751194,
+  "latest": true,
+  "file": "Xenxz-Novel-Reader-v1.2.4.apk",
+  "features": [
+    "Official LNReader repository pre-added next to Cursed Bangla, so both plugin sources are ready on first open.",
+    "Smoother reading and scrolling, with steadier auto-scroll.",
+    "Next chapters prefetch on Wi-Fi, so tapping Next opens instantly.",
+    "Smart Library filters: Unread updates, Not started, Finished and Downloaded.",
+    "Reading streak widget for your home screen.",
+    "Plugin health check, source pull-to-refresh and long-press quick actions, a backup reminder, and novel pages tinted from the cover colour."
+  ]
+}

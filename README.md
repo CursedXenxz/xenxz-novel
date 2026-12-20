@@ -21,7 +21,7 @@ npm run dev
 ```
 
 Content lives in `src/content/` (`project/main.yaml`, `features/`, `steps/`,
-`integrations/`, `faq/`).
+`integrations/`, `faq/`, `versions/`).
 
 ## Build
 
@@ -35,14 +35,20 @@ npm run seo:check
 The release APK is served from `public/download/` at
 `/download/Xenxz-Novel-Reader-v1.2.4.apk` and is committed to this repo so
 the Cloudflare Git build can serve it (other `*.apk` files stay gitignored).
-For a new version, replace the `.apk` in `public/download/`, update every
-version/size string and download link (hero, footer, FAQ, steps,
-`src/content/project/main.yaml`, `functions/api/download.js`, and this
-README), and bump `public/update.json` (`versionName`, `versionCode`,
-`downloadUrl`, `notes`) in the same commit — the in-app update message
-reads that file, so it must never point at an APK that is not on the site
-yet. `public/_headers` sets the Android package content type and
-attachment disposition for `/download/*`.
+Previous published versions stay in `public/download/` too and are listed
+with their feature notes on the Old versions page (`/versions/`, content in
+`src/content/versions/`); their direct download links do not add to the
+download counter, which counts only the home-page Download button.
+For a new version, add the new `.apk` to `public/download/` (keep the old
+ones), add a `src/content/versions/v<version>.json` entry and move the
+`latest` flag to it, update every version/size string and download link
+(hero, footer, FAQ, steps, `src/content/project/main.yaml`,
+`functions/api/download.js`, and this README), and bump
+`public/update.json` (`versionName`, `versionCode`, `downloadUrl`,
+`notes`) in the same commit — the in-app update message reads that file,
+so it must never point at an APK that is not on the site yet.
+`public/_headers` sets the Android package content type and attachment
+disposition for `/download/*`.
 
 ## Announcements (message to all app users)
 

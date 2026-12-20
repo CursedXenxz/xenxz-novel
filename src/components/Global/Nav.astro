@@ -63,6 +63,9 @@ const [features, steps] = await Promise.all([
               >
                 Plugins
               </Button>
+              <Button element="link" variant="link" href="/versions/">
+                Old versions
+              </Button>
             </>
           </nav>
           <div class="nav_actions">
@@ -173,6 +176,14 @@ const [features, steps] = await Promise.all([
               data-modal-close
             >
               Plugins
+          </Button>
+          <Button
+            element="link"
+            variant="link"
+            href="/versions/"
+            data-modal-close
+          >
+            Old versions
           </Button>
           {project.demo && (
             <Button

@@ -158,4 +158,26 @@ const faq = defineCollection({
   loader: glob({ pattern: "*.md", base: "./src/content/faq" }),
   schema: z.object({ question: text, order: z.number().int().nonnegative() }),
 });
-export const collections = { project, features, steps, integrations, faq };
+const versions = defineCollection({
+  loader: glob({ pattern: "*.json", base: "./src/content/versions" }),
+  schema: z.object({
+    version: text,
+    versionCode: z.number().int().positive(),
+    date: text,
+    sizeBytes: z.number().int().positive(),
+    latest: z.boolean().default(false),
+    file: text.regex(
+      /^Xenxz-Novel-Reader-v[\d.]+\.apk$/,
+      "Use the hosted APK file name in public/download/.",
+    ),
+    features: z.array(text).min(1),
+  }),
+});
+export const collections = {
+  project,
+  features,
+  steps,
+  integrations,
+  faq,
+  versions,
+};
