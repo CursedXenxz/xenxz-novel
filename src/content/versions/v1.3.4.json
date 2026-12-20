@@ -1,0 +1,18 @@
+{
+  "date": "21 December 2026",
+  "features": [
+    "Accounts and Leaderboard: username account with display name, 160-character bio, preset, anime and uploaded avatars with crop, guest leaderboard without logging in, and recovery-code forgot-password.",
+    "Premium frames: 11 exact-art avatar frames (Gold, Diamond, Royal, Flame, Emerald, Moon, Life, Dark Lord, Evil, Ice, Lightning) granted by the admin \u2014 ring in the ranking, small badge in the expanded profile card.",
+    "Bigger expanded profile cards with books read, chapters, reading time and streak in full, ADMIN and MOD tags with icons, and profile, avatar and tag auto-reload.",
+    "Reading: exact-paragraph resume from History and Continue, fullscreen mode, light and dark themes remembered separately, redesigned reader settings, bookmarks with notes, search in chapter, and a floating selection toolbar with Bookmark.",
+    "Listen: redesigned resizable player with lock and reset, English-first voice lists in every engine, Google voice retry with clear rate-limit errors and an optional own API key.",
+    "Statistics: premium redesign with books read, streak and a 7 / 30 / All activity chart \u2014 counts come from real reading and cannot be edited.",
+    "Backup and restore carry statistics and all settings preferences merge-safe, with progress in a Task Queue; incognito chapter cache auto-deletes when you leave.",
+    "Also since v1.2.6: Beyonder reading theme and Alegreya font, wider Contents drawer, draggable chapter scrollbar, premium novel headers, Edit profile redesign, and fresh installs starting on Dynamic theme with system light/dark."
+  ],
+  "file": "Xenxz-Novel-Reader-v1.3.4.apk",
+  "latest": true,
+  "sizeBytes": 26467024,
+  "version": "1.3.4",
+  "versionCode": 39
+}

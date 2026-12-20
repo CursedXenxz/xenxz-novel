@@ -1,6 +1,6 @@
 {
   "icon": "activity",
   "title": "Listen with TTS",
-  "description": "Full text-to-speech with media controls showing cover art and progress, speed that stays where you set it, a device voice picker, and pronunciation editing — including silent entries for symbols you never want spoken.",
+  "description": "Full text-to-speech with Device, Online and Google voices (English first, optional own Google key), a resizable lockable player, media controls, speed that stays where you set it, and pronunciation editing \u2014 including silent entries for symbols you never want spoken.",
   "order": 2
 }

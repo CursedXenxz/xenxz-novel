@@ -1,6 +1,6 @@
 {
   "icon": "apps",
   "title": "Library & downloads",
-  "description": "Sort and filter your library with smart filters (unread updates, not started, finished, downloaded), multi-select, categories and history, a reading streak widget, download progress in notifications, a storage manager, and one-tap plugin updates with Update all.",
+  "description": "Sort and filter your library, multi-select, categories and history, a reading streak widget, novel-page download progress with pause and cancel, a Task Queue for downloads, backup and restore, a storage manager, and one-tap plugin updates with Update all.",
   "order": 4
 }

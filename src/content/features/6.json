@@ -1,6 +1,6 @@
 {
   "icon": "shield",
   "title": "Backup & restore",
-  "description": "Back up your library and settings, restore them on a new phone, and migrate novels between plugins when a source moves.",
+  "description": "Back up your library, statistics and every settings preference with progress shown, restore merge-safe on a new phone so nothing goes backwards, and migrate novels between plugins when a source moves.",
   "order": 5
 }

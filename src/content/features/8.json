@@ -1,6 +1,6 @@
 {
   "icon": "users",
-  "title": "Leaderboard & sync",
-  "description": "Optional username account for the Leaderboard \u2014 preset or sharper uploaded avatar photos, display names, chapters, reading time and streak, updated every 30 minutes, with a recovery code for forgot-password \u2014 plus AniList and MyAnimeList sync and LNReader backup import.",
+  "title": "Leaderboard & profiles",
+  "description": "Optional username account for the Leaderboard \u2014 display name and bio, preset, anime or uploaded avatars, admin-granted premium frames, books read, chapters, reading time and streak, updated every 30 minutes with a recovery code for forgot-password \u2014 plus AniList and MyAnimeList sync and LNReader backup import.",
   "order": 7
 }
