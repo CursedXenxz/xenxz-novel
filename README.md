@@ -32,9 +32,11 @@ npm run seo:check
 
 ## APK hosting
 
-The release APK is served from `public/download/` at
-`/download/Xenxz-Novel-Reader-v1.3.4.apk` and is committed to this repo so
-the Cloudflare Git build can serve it (other `*.apk` files stay gitignored).
+The release APK is served at `/download/Xenxz-Novel-Reader-v1.3.4.apk`.
+At 26.5 MB it exceeds the 25 MiB Cloudflare Pages asset limit, so it is
+stored as two halves in `public/download/parts/` and streamed back as one
+exact file by `functions/download/[[path]].js` (other `*.apk` files stay
+gitignored).
 Previous published versions stay in `public/download/` too and are listed
 with their feature notes on the Old versions page (`/versions/`, content in
 `src/content/versions/`); their direct download links do not add to the
