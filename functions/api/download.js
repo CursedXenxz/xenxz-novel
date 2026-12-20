@@ -6,6 +6,6 @@ export async function onRequestGet({ env, request }) {
   } catch {
     // Never block the download if counting fails.
   }
-  const url = new URL("/download/Xenxz-Novel-Reader-v1.2.4.apk", request.url);
+  const url = new URL("/download/Xenxz-Novel-Reader-v1.2.6.apk", request.url);
   return Response.redirect(url.toString(), 302);
 }

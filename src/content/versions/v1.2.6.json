@@ -1,0 +1,15 @@
+{
+  "date": "20 December 2026",
+  "features": [
+    "Expandable novel cover: tap the cover on the novel page to view it fullscreen with pinch zoom, pan, double-tap zoom, and save or share the cover.",
+    "Copyable novel title by long-press, and a selectable synopsis so you can copy just the part you need while tap still expands and collapses it.",
+    "Floating text-selection toolbar in the reader \u2014 Copy, Share, Select all, Web search and more \u2014 with draggable handles across paragraphs.",
+    "Web search opens in an in-app popup sheet over the reader, so you can check a word or name without leaving the chapter.",
+    "Categorized crash logs: repeated crashes are grouped with counts and sorted into categories, with search, filters, copy, share and delete."
+  ],
+  "file": "Xenxz-Novel-Reader-v1.2.6.apk",
+  "latest": true,
+  "sizeBytes": 23833530,
+  "version": "1.2.6",
+  "versionCode": 31
+}
