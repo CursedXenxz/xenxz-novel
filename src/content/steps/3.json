@@ -1,6 +1,6 @@
 {
   "title": "Add your sources",
-  "description": "The Cursed Bangla repository is pre-added. For more sources, open Settings, then Repositories, and paste a repository URL.",
+  "description": "The Cursed Bangla and official LNReader repositories are both pre-added. For more sources, open Settings, then Repositories, and paste a repository URL.",
   "command": "https://raw.githubusercontent.com/CursedXenxz/cursed-bangla-plugins/plugins/.dist/plugins.min.json",
   "order": 2
 }
