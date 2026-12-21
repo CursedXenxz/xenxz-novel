@@ -9,6 +9,7 @@ import ContentProjectFeatures from "@/components/Content/ContentProjectFeatures.
 import ContentProjectSetup from "@/components/Content/ContentProjectSetup.astro";
 import ContentProjectIntegrations from "@/components/Content/ContentProjectIntegrations.astro";
 import ContentProjectFaq from "@/components/Content/ContentProjectFaq.astro";
+import ContentProjectReviews from "@/components/Content/ContentProjectReviews.astro";
 import SectionProjectCta from "@/components/Content/SectionProjectCta.astro";
 const [entry, features, steps, integrations, faq] = await Promise.all([
   getEntry("project", "main"),
@@ -67,6 +68,8 @@ const byOrder = (
       integrations={integrations.sort(byOrder)}
     /></Section
   >
+  <!-- Reader reviews -->
+  <Section paddingTop="none"><ContentProjectReviews /></Section>
   <!-- Frequently asked questions -->
   <Section render={faq.length > 0} paddingTop="none"
     ><ContentProjectFaq

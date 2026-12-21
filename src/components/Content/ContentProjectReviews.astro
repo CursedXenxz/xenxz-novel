@@ -1,0 +1,303 @@
+---
+import ContentWrapper from "@/components/Wrapper/ContentWrapper.astro";
+import Heading from "@/components/Typography/Heading.astro";
+import Paragraph from "@/components/Typography/Paragraph.astro";
+---
+
+<ContentWrapper>
+  <div class="project-reviews_wrap" id="reviews">
+    <span class="project-reviews_label">READER REVIEWS</span>
+    <Heading variant="h2" class="project-reviews_heading">
+      What readers say.
+    </Heading>
+    <Paragraph class="project-reviews_intro" maxWidth={55}>
+      Tried Xenxz Novel Reader? Leave a rating and a few words — it helps
+      other readers decide.
+    </Paragraph>
+    <p class="project-reviews_summary" data-review-summary>
+      No reviews yet — be the first.
+    </p>
+
+    <form class="project-reviews_form" data-review-form>
+      <div class="project-reviews_stars" role="radiogroup" aria-label="Your rating">
+        {[1, 2, 3, 4, 5].map((value) => (
+          <button
+            type="button"
+            class="project-reviews_star"
+            data-star={value}
+            aria-label={`${value} star${value > 1 ? "s" : ""}`}
+            aria-pressed="false"
+          >
+            ★
+          </button>
+        ))}
+      </div>
+      <input
+        class="project-reviews_input"
+        type="text"
+        name="name"
+        maxlength="40"
+        placeholder="Your name (optional)"
+        autocomplete="name"
+      />
+      <textarea
+        class="project-reviews_input"
+        name="text"
+        rows="3"
+        maxlength="500"
+        required
+        placeholder="What do you like about the app?"
+      ></textarea>
+      <input
+        class="project-reviews_honeypot"
+        type="text"
+        name="website"
+        tabindex="-1"
+        autocomplete="off"
+        aria-hidden="true"
+      />
+      <button type="submit" class="project-reviews_submit" data-review-submit>
+        Post review
+      </button>
+      <p class="project-reviews_message" data-review-message role="status"></p>
+    </form>
+
+    <ul class="project-reviews_list" data-review-list></ul>
+  </div>
+</ContentWrapper>
+
+<script is:inline>
+  (() => {
+    const form = document.querySelector("[data-review-form]");
+    if (!form) return;
+    const list = document.querySelector("[data-review-list]");
+    const summary = document.querySelector("[data-review-summary]");
+    const message = document.querySelector("[data-review-message]");
+    const submit = document.querySelector("[data-review-submit]");
+    const stars = [...form.querySelectorAll("[data-star]")];
+    let rating = 0;
+
+    const paintStars = () =>
+      stars.forEach((star) => {
+        const active = Number(star.dataset.star) <= rating;
+        star.classList.toggle("active", active);
+        star.setAttribute("aria-pressed", String(active));
+      });
+    stars.forEach((star) =>
+      star.addEventListener("click", () => {
+        rating = Number(star.dataset.star);
+        paintStars();
+      }),
+    );
+
+    const render = (data) => {
+      summary.textContent = data.count
+        ? `${"★".repeat(Math.round(data.average))} ${data.average} / 5 from ${data.count} review${data.count > 1 ? "s" : ""}`
+        : "No reviews yet — be the first.";
+      list.replaceChildren(
+        ...data.reviews.map((review) => {
+          const item = document.createElement("li");
+          item.className = "project-reviews_item";
+          const head = document.createElement("div");
+          head.className = "project-reviews_item-head";
+          const name = document.createElement("strong");
+          name.textContent = review.name;
+          const starsEl = document.createElement("span");
+          starsEl.className = "project-reviews_item-stars";
+          starsEl.textContent =
+            "★".repeat(review.rating) + "☆".repeat(5 - review.rating);
+          const date = document.createElement("span");
+          date.className = "project-reviews_item-date";
+          date.textContent = review.date;
+          head.append(name, starsEl, date);
+          const text = document.createElement("p");
+          text.textContent = review.text;
+          item.append(head, text);
+          return item;
+        }),
+      );
+    };
+
+    fetch("/api/reviews")
+      .then((r) => r.json())
+      .then(render)
+      .catch(() => {});
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (!rating) {
+        message.textContent = "Pick a star rating first.";
+        return;
+      }
+      submit.disabled = true;
+      message.textContent = "Posting…";
+      try {
+        const response = await fetch("/api/reviews", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            name: form.name.value,
+            text: form.text.value,
+            website: form.website.value,
+            rating,
+          }),
+        });
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error || "Could not post.");
+        render(data);
+        form.reset();
+        rating = 0;
+        paintStars();
+        message.textContent = "Thanks — your review is live.";
+      } catch (error) {
+        message.textContent = error.message;
+      } finally {
+        submit.disabled = false;
+      }
+    });
+  })();
+</script>
+
+<style is:global>
+  @layer components {
+    .project-reviews_wrap {
+      width: 100%;
+      & .project-reviews_label {
+        font: 0.65rem var(--font-code);
+        letter-spacing: 0.12em;
+        color: var(--brand-500);
+      }
+      & .project-reviews_heading {
+        margin-top: 1.2rem;
+      }
+      & .project-reviews_intro {
+        color: var(--text-2);
+      }
+      & .project-reviews_summary {
+        margin: 1.4rem 0 0;
+        font-weight: 650;
+        color: var(--brand-500);
+      }
+      & .project-reviews_form {
+        margin-top: 1.4rem;
+        display: grid;
+        gap: 0.8rem;
+        max-width: 36rem;
+        padding: 1.4rem;
+        border: var(--border-width) solid
+          color-mix(in lab, var(--brand-500) 35%, transparent);
+        border-radius: 1.25rem;
+        background: linear-gradient(
+          135deg,
+          color-mix(in lab, var(--brand-500) 12%, transparent),
+          color-mix(in lab, var(--brand-500) 3%, transparent) 55%
+        );
+      }
+      & .project-reviews_stars {
+        display: flex;
+        gap: 0.25rem;
+      }
+      & .project-reviews_star {
+        border: 0;
+        background: none;
+        cursor: pointer;
+        padding: 0.15rem;
+        font-size: 1.9rem;
+        line-height: 1;
+        color: color-mix(in lab, var(--text) 25%, transparent);
+        transition: color 0.15s ease, transform 0.15s ease;
+        &.active {
+          color: var(--brand-500);
+        }
+        &:hover {
+          transform: scale(1.15);
+        }
+      }
+      & .project-reviews_input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 0.8rem 1rem;
+        border: var(--border-width) solid var(--border);
+        border-radius: 0.85rem;
+        background: color-mix(in lab, var(--text) 4%, transparent);
+        color: var(--text);
+        font: inherit;
+        font-size: 0.95rem;
+        resize: vertical;
+        &:focus {
+          outline: 2px solid var(--brand-500);
+          outline-offset: 1px;
+        }
+      }
+      & .project-reviews_honeypot {
+        position: absolute;
+        left: -9999px;
+        width: 1px;
+        height: 1px;
+        opacity: 0;
+      }
+      & .project-reviews_submit {
+        border: 0;
+        cursor: pointer;
+        padding: 0.85rem 1.4rem;
+        border-radius: var(--radius-round);
+        background: var(--brand-500);
+        color: var(--brand-text);
+        font: inherit;
+        font-weight: 650;
+        &:disabled {
+          opacity: 0.6;
+          cursor: wait;
+        }
+      }
+      & .project-reviews_message {
+        margin: 0;
+        min-height: 1.2em;
+        font-size: 0.88rem;
+        color: var(--text-2);
+      }
+      & .project-reviews_list {
+        margin: 1.6rem 0 0;
+        padding: 0;
+        list-style: none;
+        display: grid;
+        gap: 0.85rem;
+        max-width: 44rem;
+      }
+      & .project-reviews_item {
+        padding: 1.1rem 1.25rem;
+        border: var(--border-width) solid var(--border);
+        border-radius: 1.1rem;
+        background: color-mix(in lab, var(--brand-500) 3%, transparent);
+        & p {
+          margin: 0.55rem 0 0;
+          color: var(--text-2);
+          line-height: 1.55;
+        }
+      }
+      & .project-reviews_item-head {
+        display: flex;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: 0.4rem 0.8rem;
+      }
+      & .project-reviews_item-stars {
+        color: var(--brand-500);
+        letter-spacing: 0.1em;
+      }
+      & .project-reviews_item-date {
+        margin-left: auto;
+        font-size: 0.8rem;
+        color: var(--text-2);
+      }
+      @media (width < 48rem) {
+        & .project-reviews_form {
+          padding: 1.15rem;
+        }
+        & .project-reviews_submit {
+          width: 100%;
+        }
+      }
+    }
+  }
+</style>
