@@ -3,20 +3,20 @@ shortName: Xenxz
 description:
   Xenxz Novel Reader is an Android novel reader with LNReader-compatible plugins,
   community plugin sources, local EPUB, PDF and MOBI books, themes and text-to-speech.
-eyebrow: ANDROID NOVEL READER · V1.3.4
+eyebrow: ANDROID NOVEL READER · V1.4.0
 headline: Your novels.
 headlineAccent: Your reader.
 intro: Read from community plugin sources or your own local books, shape every detail of the reading experience, and keep your library on your device. Download the Android APK and start reading in minutes.
 command: https://raw.githubusercontent.com/CursedXenxz/cursed-bangla-plugins/plugins/.dist/plugins.min.json
 repository: https://github.com/CursedXenxz/cursed-bangla-plugins
 docs: https://xznreader.pages.dev/#plugins
-license: v1.3.4
+license: v1.4.0
 author: Xenxz
 authorUrl: https://github.com/CursedXenxz
 stats:
-  - value: v1.3.4
-    label: Latest release · 26.5 MB APK
-    href: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.3.4.apk
+  - value: v1.4.0
+    label: Latest release · 31.1 MB APK
+    href: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.4.0.apk
   - value: __DOWNLOADS__
     label: APK downloads so far
   - value: EPUB · PDF · MOBI
@@ -39,7 +39,7 @@ integrationsIntro:
   and the official LNReader repository are both pre-added, and you can add any other
   repository by pasting its URL in Settings, then Repositories.
 ctaHeading: Start reading tonight.
-ctaIntro: Download Xenxz Novel Reader v1.3.4 (26.5 MB .apk), add your sources, and pick up your next chapter where you left off.
+ctaIntro: Download Xenxz Novel Reader v1.4.0 (31.1 MB .apk), add your sources, and pick up your next chapter where you left off.
 preview:
   address: xznreader.pages.dev
   title: Your library
@@ -84,9 +84,9 @@ faqIntro: From installing the APK to adding plugin sources — the answers befor
 stamp:
   enabled: true
   ringText: XENXZ NOVEL READER · ANDROID ·
-  title: Download v1.3.4
-  label: Download the Xenxz Novel Reader v1.3.4 APK
-  href: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.3.4.apk
+  title: Download v1.4.0
+  label: Download the Xenxz Novel Reader v1.4.0 APK
+  href: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.4.0.apk
 seo:
   image: /og-image.jpg
   imageAlt: Xenxz Novel Reader — Your novels. Your reader. Android novel reader with plugins, local books and text-to-speech.

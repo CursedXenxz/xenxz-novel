@@ -2,6 +2,14 @@
 // two stored parts back as one exact file. Other paths fall through
 // to the static assets.
 const SPLIT = {
+  "Xenxz-Novel-Reader-v1.4.0.apk": {
+    parts: ["/download/parts/v1.4.0.part1", "/download/parts/v1.4.0.part2"],
+    size: 31058828,
+  },
+  "Xenxz-Novel-Reader-v1.3.9.apk": {
+    parts: ["/download/parts/v1.3.9.part1", "/download/parts/v1.3.9.part2"],
+    size: 31042444,
+  },
   "Xenxz-Novel-Reader-v1.3.4.apk": {
     parts: ["/download/parts/v1.3.4.part1", "/download/parts/v1.3.4.part2"],
     size: 26467024,
