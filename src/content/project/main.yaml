@@ -2,31 +2,31 @@ name: Xenxz Novel Reader
 shortName: Xenxz
 description:
   Xenxz Novel Reader is an Android novel reader with LNReader-compatible plugins,
-  community plugin sources, local EPUB, PDF and MOBI books, themes and text-to-speech.
-eyebrow: ANDROID NOVEL READER · V1.4.5
+  community plugin sources, local EPUB, PDF and MOBI books, themes, text-to-speech with downloadable offline AI voices, and built-in translation.
+eyebrow: ANDROID NOVEL READER · V1.5.7
 headline: Your novels.
 headlineAccent: Your reader.
-intro: Read from community plugin sources or your own local books, shape every detail of the reading experience, and keep your library on your device. Download the Android APK and start reading in minutes.
+intro: Read from community plugin sources or your own local books, translate chapters, titles and tags into your language, listen with downloadable offline AI voices, and keep your library on your device. Download the Android APK and start reading in minutes.
 command: https://raw.githubusercontent.com/CursedXenxz/cursed-bangla-plugins/plugins/.dist/plugins.min.json
 repository: https://github.com/CursedXenxz/cursed-bangla-plugins
 docs: https://xznreader.pages.dev/#plugins
-license: v1.4.5
+license: v1.5.7
 author: Xenxz
 authorUrl: https://github.com/CursedXenxz
 stats:
-  - value: v1.4.5
-    label: Latest release · 31.1 MB APK
-    href: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.4.5.apk
+  - value: v1.5.7
+    label: Latest release · 46.0 MB APK
+    href: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.5.7.apk
   - value: __DOWNLOADS__
     label: APK downloads so far
   - value: EPUB · PDF · MOBI
     label: Local books, fully offline
   - value: Text-to-speech
-    label: Listen to chapters hands-free
+    label: Listen hands-free, incl. offline AI voices
 featuresHeading: |-
   Everything a reader needs.
   Nothing it doesn't.
-featuresIntro: Plugin sources and local books in one library, a reader you can tune to your eyes, listening built in, exact-paragraph resume, a premium Statistics page, and an optional account with Leaderboard, profile bio, anime avatars and premium frames you can view without logging in — no account required to start reading.
+featuresIntro: Plugin sources and local books in one library, built-in translation with free, offline and AI engines, listening with downloadable offline AI voices, exact-paragraph resume, a premium Statistics page, and an optional account with Leaderboard, profile bio, anime avatars and premium frames you can view without logging in — no account required to start reading.
 setupHeading: Download. Install. Read.
 setupIntro: Three steps from this page to your first chapter. The APK is hosted right here, so the download always matches the version shown on this site.
 setupNote:
@@ -39,7 +39,7 @@ integrationsIntro:
   and the official LNReader repository are both pre-added, and you can add any other
   repository by pasting its URL in Settings, then Repositories.
 ctaHeading: Start reading tonight.
-ctaIntro: Download Xenxz Novel Reader v1.4.5 (31.1 MB .apk), add your sources, and pick up your next chapter where you left off.
+ctaIntro: Download Xenxz Novel Reader v1.5.7 (46.0 MB .apk), add your sources, and pick up your next chapter where you left off.
 preview:
   address: xznreader.pages.dev
   title: Your library
@@ -71,8 +71,9 @@ highlights:
     description:
       Light and dark theme presets, pure black, a custom colour picker and an app icon
       picker — plus a continue-reading widget, in-app update messages, and full
-      text-to-speech with media controls, device voices and pronunciation editing, so a
-      chapter can continue in your ears when your eyes need a rest.
+      text-to-speech with media controls, device and downloadable offline AI voices and
+      pronunciation editing, so a
+      chapter can continue in your ears when your eyes need a rest. Translate chapters, chapter titles, novel titles, synopsis, genre and tags, with bulk translation running in the background.
     graphic: roles
     image: ../../assets/screenshots/xenxz-reader.png
     imageAlt: Xenxz Novel Reader reading view showing a chapter with Prev, Contents, Day, Settings, Listen and Next controls.
@@ -84,11 +85,11 @@ faqIntro: From installing the APK to adding plugin sources — the answers befor
 stamp:
   enabled: true
   ringText: XENXZ NOVEL READER · ANDROID ·
-  title: Download v1.4.5
-  label: Download the Xenxz Novel Reader v1.4.5 APK
-  href: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.4.5.apk
+  title: Download v1.5.7
+  label: Download the Xenxz Novel Reader v1.5.7 APK
+  href: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.5.7.apk
 seo:
   image: /og-image.jpg
-  imageAlt: Xenxz Novel Reader — Your novels. Your reader. Android novel reader with plugins, local books and text-to-speech.
+  imageAlt: Xenxz Novel Reader — Your novels. Your reader. Android novel reader with plugins, local books, translation and text-to-speech.
   imageWidth: 1200
   imageHeight: 630

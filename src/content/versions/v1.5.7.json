@@ -1,0 +1,16 @@
+{
+  "date": "23 December 2026",
+  "features": [
+    "Built-in translation, rebuilt: 12 engines - Google ML Kit offline, Google Translate (Free), Gemini Nano offline, LibreTranslate and Free AI, plus AI engines Gemini, Claude, OpenAI, DeepSeek, OpenRouter, NVIDIA NIM and Ollama with your own API key. AI Integration loads the provider model list automatically, so there is no model name to type, with Test API and a custom translation prompt.",
+    "Novel titles, chapter titles, synopsis, genre, tags and the whole chapter list auto-translate with Google. Translated chapters stay saved and reopen instantly, with Re-translate in reader More and a loading progress animation while translating.",
+    "Bulk translation fixed: Next 5, Next 10, All or a custom From-To chapter range, running in the background in the Task Queue even if you leave the page.",
+    "Offline AI voices, downloaded inside the app - no voice model is inside the APK. Mesm brings 10 English voices (first download about 6-10 MB) and Kokoro brings 28 English voices (first download about 97 MB). Hear a voice before downloading, pause and resume downloads, and browse Edge, Google, Device, Mesm and Kokoro in one premium voice card with All, Female and Male tabs and search.",
+    "Novel page redesigned with a unique info card - Source, Language, State and Chapters - with the author under the title and Add to library and WebView in the header.",
+    "Smooth everywhere: tab animation is always on and smooth, and lag is fixed across translation, Listen, Library, novel search and all scrolling."
+  ],
+  "file": "Xenxz-Novel-Reader-v1.5.7.apk",
+  "latest": true,
+  "sizeBytes": 45966832,
+  "version": "1.5.7",
+  "versionCode": 58
+}

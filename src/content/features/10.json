@@ -1,0 +1,6 @@
+{
+  "icon": "globe",
+  "title": "Built-in translation",
+  "description": "Translate chapters with 12 engines — Google ML Kit offline, Google Translate (Free), Gemini Nano, LibreTranslate, Free AI, or AI engines like Gemini, Claude, OpenAI, DeepSeek, OpenRouter, NVIDIA NIM and Ollama with your own key. Models load automatically, no model name to type. Novel and chapter titles, synopsis, genre, tags and the whole chapter list auto-translate with Google, translated chapters stay saved, and bulk translation (Next 5, Next 10, All or a custom From–To range) runs in the background Task Queue.",
+  "order": 3
+}

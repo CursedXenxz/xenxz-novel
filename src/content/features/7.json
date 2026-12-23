@@ -2,5 +2,5 @@
   "icon": "code",
   "title": "Custom code",
   "description": "Restyle chapter pages with Custom CSS, fix recurring text with ordered Find & Replace rules, or transform chapters with sandboxed Custom JS — Listen follows what is displayed.",
-  "order": 6
+  "order": 7
 }
