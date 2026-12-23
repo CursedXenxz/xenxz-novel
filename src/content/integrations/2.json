@@ -1,9 +1,0 @@
-{
-  "title": "Official LNReader repo",
-  "description": "The official LNReader plugin repository is pre-added next to Cursed Bangla. Its plugins run in Xenxz Novel Reader unchanged.",
-  "language": "text",
-  "code": "Settings → Repositories (pre-added)",
-  "href": "https://www.lnreader.app/plugins",
-  "order": 1,
-  "package": "Official plugin list"
-}

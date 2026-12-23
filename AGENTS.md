@@ -1,11 +1,14 @@
 # Xenxz Novel Reader website
 
-Astro + Tailwind CSS + Preline site (ScrewFast design, MIT), deployed to
-Cloudflare Pages project `xznreader` from GitHub `CursedXenxz/xenxz-novel`.
+VitePress site based on the Mihon website code (MPL-2.0, see `LICENSE`),
+deployed to Cloudflare Pages project `xznreader` from GitHub
+`CursedXenxz/xenxz-novel-reader-website`.
 
-- Content lives in `src/content/`; pages in `src/pages/`.
+- Pages in `src/`; theme in `src/.vitepress/`; content in
+  `src/.vitepress/theme/data/site.ts` and `src/index.md`.
 - `functions/` holds the download counter, reviews API and split-APK streaming.
   Do not break `/api/download`, `/api/download-count`, `/api/reviews`,
   `/download/*.apk` or `public/update.json`.
-- `src/content/faq/8.md` is held by the owner: never commit or publish it.
+- The held tracking FAQ is not in this repo: never add or publish it
+  without the owner saying so.
 - Publish only on the owner's explicit yes, signed as CursedXenxz.

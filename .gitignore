@@ -1,8 +1,8 @@
 # build output
 dist/
 
-# generated types
-.astro/
+# vitepress cache
+src/.vitepress/cache/
 
 # dependencies
 node_modules/

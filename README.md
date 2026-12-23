@@ -7,27 +7,28 @@ books, themes, text-to-speech with downloadable offline AI voices, and built-in 
 Live site: https://xznreader.pages.dev
 APK download: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.5.7.apk
 
-Built with Astro, Tailwind CSS and Preline, following the
-[ScrewFast](https://github.com/mearashadowfax/ScrewFast) design (MIT licence,
-see `LICENSE`).
+Built with VitePress on the [Mihon website](https://github.com/mihonapp/website)
+code (MPL-2.0 licence, see `LICENSE`), recolored purple-black with
+Xenxz Novel Reader branding and content. No Mihon name, logo or content
+is used on the site.
 
 ## Develop
 
-Requires Node.js 22.12 or newer.
+Requires Node.js 22 or newer.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Content lives in `src/content/` (`project/main.yaml`, `features/`, `steps/`,
-`integrations/`, `faq/`, `versions/`).
+Pages live in `src/` (`index.md`, `download/`, `versions/`), the theme in
+`src/.vitepress/`, and site content (features, steps, plugins, FAQ,
+versions) in `src/.vitepress/theme/data/site.ts` and `src/index.md`.
 
 ## Build
 
 ```sh
-PUBLIC_SITE_URL=https://xznreader.pages.dev npm run build
-npm run seo:check
+npm run build
 ```
 
 ## APK hosting
@@ -39,13 +40,13 @@ exact file by `functions/download/[[path]].js` (other `*.apk` files stay
 gitignored).
 Previous published versions stay in `public/download/` too and are listed
 with their feature notes on the Old versions page (`/versions/`, content in
-`src/content/versions/`); their direct download links do not add to the
+`src/.vitepress/theme/data/site.ts`); their direct download links do not add to the
 download counter, which counts only the home-page Download button.
 For a new version, add the new `.apk` to `public/download/` (keep the old
-ones), add a `src/content/versions/v<version>.json` entry and move the
+ones), add a versions entry in `src/.vitepress/theme/data/site.ts` and move the
 `latest` flag to it, update every version/size string and download link
-(hero, footer, FAQ, steps, `src/content/project/main.yaml`,
-`functions/api/download.js`, and this README), and bump
+(hero and features in `src/index.md`, navbar, download page, FAQ and steps
+in `site.ts`, `functions/api/download.js`, and this README), and bump
 `public/update.json` (`versionName`, `versionCode`, `downloadUrl`,
 `notes`) in the same commit — the in-app update message reads that file,
 so it must never point at an APK that is not on the site yet.
@@ -106,5 +107,5 @@ repository: every push to `main` builds and deploys automatically.
 
 ## Credits
 
-- ScrewFast template design by Emil Gulamov — MIT (see `LICENSE`)
-- Astro, Tailwind CSS and Preline
+- Website code based on the [Mihon website](https://github.com/mihonapp/website) — MPL-2.0 (see `LICENSE`)
+- VitePress and Vue
