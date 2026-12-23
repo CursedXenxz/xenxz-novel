@@ -254,15 +254,16 @@ main img {
 }
 
 /**
- * Hero: centered floating phone over a purple gradient, huge app
- * name and tagline below it (Mihon homepage arrangement).
+ * Hero: Mihon homepage arrangement — pale lavender-to-white gradient
+ * (light and airy in both colour modes), a moderate white-framed
+ * floating phone, then huge purple app name and dark tagline.
  */
 .VPHero.has-image {
-  padding: calc(var(--vp-nav-height) + 2rem) 1.5rem 3.5rem
-  background: radial-gradient(ellipse 90% 65% at 50% 32%, #ddd6fe 0%, #ede9fe 45%, transparent 78%)
-}
-.dark .VPHero.has-image {
-  background: radial-gradient(ellipse 90% 65% at 50% 32%, #3b1470 0%, #1e0a3d 48%, transparent 78%)
+  padding: calc(var(--vp-nav-height) + 2.5rem) 1.5rem 4.5rem
+  background:
+    radial-gradient(ellipse 75% 55% at 50% 36%, rgba(167, 139, 250, 0.38) 0%, rgba(221, 214, 254, 0.28) 45%, transparent 75%),
+    linear-gradient(180deg, #ffffff 0%, #ede9fe 52%, #f5f3ff 100%)
+  --vp-home-hero-name-background: -webkit-linear-gradient(120deg, #8b5cf6 30%, #6d28d9)
 }
 .VPHero.has-image .container {
   display: flex
@@ -275,12 +276,12 @@ main img {
 .VPHero.has-image .image {
   order: -1
   min-height: 0
-  margin: 0 0 2rem
+  margin: 0 0 2.5rem
   flex: none
 }
 .VPHero.has-image .image-container {
   position: relative
-  width: min(290px, 70vw)
+  width: min(300px, 62vw)
   height: auto
   margin: 0 auto
   transform: none
@@ -296,9 +297,12 @@ main img {
   max-height: none
   height: auto
   transform: none
-  border-radius: 40px
-  border: 3px solid rgba(139, 92, 246, 0.55)
-  box-shadow: 0 30px 60px -18px rgba(76, 29, 149, 0.55), 0 12px 28px rgba(0, 0, 0, 0.35)
+  box-sizing: border-box
+  border-radius: 44px
+  border: 10px solid #ffffff
+  outline: 1px solid rgba(139, 92, 246, 0.22)
+  background: #ffffff
+  box-shadow: 0 24px 48px -16px rgba(109, 40, 217, 0.28), 0 10px 24px rgba(31, 36, 48, 0.12)
 }
 .VPHero.has-image .main {
   width: 100%
@@ -324,19 +328,35 @@ main img {
   line-height: 1.12
   letter-spacing: -0.02em
   font-weight: 800
+  color: #1f2430
 }
 .VPHero.has-image .tagline {
   max-width: 42rem
   margin: 1.25rem auto 0
   font-size: clamp(1rem, 3.6vw, 1.2rem)
   line-height: 1.65
+  color: #4b5563
 }
 .VPHero.has-image .actions {
   justify-content: center
   flex-wrap: wrap
 }
+.VPHero.has-image .VPButton.alt {
+  background-color: #ffffff
+  color: #1f2430
+  border-color: rgba(139, 92, 246, 0.35)
+}
+.VPHero.has-image .VPButton.alt:hover {
+  background-color: #ede9fe
+  color: #1f2430
+  border-color: rgba(139, 92, 246, 0.55)
+}
 .VPHero.has-image .latest-release {
   text-align: center
+  color: #4b5563
+}
+.VPHero.has-image .latest-release strong {
+  color: #6d28d9
 }
 @media (min-width 960px) {
   .VPHero.has-image {
