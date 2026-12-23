@@ -5,14 +5,14 @@ layout: home
 
 hero:
   name: Xenxz Novel Reader
-  text: Your novels. Your reader.
-  tagline: Read from community plugin sources or your own local books, translate chapters, titles and tags, listen with downloadable offline AI voices, and keep your library on your device.
+  text: Full-featured novel reader
+  tagline: Discover, read and listen to novels from plugin sources or your own local books — easier than ever on your Android device.
   image:
     alt: Xenxz Novel Reader library
     src: /img/library-phone.png
   actions:
     - theme: brand
-      text: Download v1.5.7 APK
+      text: Download v1.5.7
       link: /api/download
     - theme: alt
       text: Old versions

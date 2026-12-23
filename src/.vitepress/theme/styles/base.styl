@@ -261,8 +261,8 @@ main img {
 .VPHero.has-image {
   padding: calc(var(--vp-nav-height) + 2.5rem) 1.5rem 4.5rem
   background:
-    radial-gradient(ellipse 75% 55% at 50% 36%, rgba(167, 139, 250, 0.38) 0%, rgba(221, 214, 254, 0.28) 45%, transparent 75%),
-    linear-gradient(180deg, #ffffff 0%, #ede9fe 52%, #f5f3ff 100%)
+    radial-gradient(ellipse 46% 38% at 50% 30%, rgba(167, 139, 250, 0.42) 0%, rgba(221, 214, 254, 0.30) 48%, transparent 74%),
+    linear-gradient(180deg, #ffffff 0%, #faf9ff 55%, #f5f3ff 100%)
   --vp-home-hero-name-background: -webkit-linear-gradient(120deg, #8b5cf6 30%, #6d28d9)
 }
 .VPHero.has-image .container {
@@ -281,7 +281,7 @@ main img {
 }
 .VPHero.has-image .image-container {
   position: relative
-  width: min(300px, 62vw)
+  width: min(230px, 58vw)
   height: auto
   margin: 0 auto
   transform: none
@@ -317,14 +317,14 @@ main img {
   overflow-wrap: break-word
 }
 .VPHero.has-image .name {
-  font-size: clamp(2.5rem, 10.5vw, 5.25rem)
+  font-size: clamp(2.4rem, 9.5vw, 4.5rem)
   line-height: 1.05
   letter-spacing: -0.02em
   font-weight: 800
 }
 .VPHero.has-image .text {
   margin-top: 0.75rem
-  font-size: clamp(1.85rem, 7.5vw, 3.4rem)
+  font-size: clamp(2rem, 8.5vw, 3.6rem)
   line-height: 1.12
   letter-spacing: -0.02em
   font-weight: 800
@@ -340,11 +340,28 @@ main img {
 .VPHero.has-image .actions {
   justify-content: center
   flex-wrap: wrap
+  gap: 0.75rem
+}
+.VPHero.has-image .VPButton {
+  border-radius: 999px
+  padding: 0 1.6rem
+  line-height: 46px
+  font-size: 1rem
+  font-weight: 600
+}
+.VPHero.has-image .VPButton.brand {
+  background-color: #5b21b6
+  border-color: #5b21b6
+  color: #ffffff
+}
+.VPHero.has-image .VPButton.brand:hover {
+  background-color: #6d28d9
+  border-color: #6d28d9
 }
 .VPHero.has-image .VPButton.alt {
-  background-color: #ffffff
+  background-color: #eef0f4
   color: #1f2430
-  border-color: rgba(139, 92, 246, 0.35)
+  border-color: transparent
 }
 .VPHero.has-image .VPButton.alt:hover {
   background-color: #ede9fe
@@ -363,6 +380,34 @@ main img {
     padding-top: calc(var(--vp-nav-height) + 3rem)
   }
   .VPHero.has-image .image-container {
-    width: 320px
+    width: 260px
   }
+}
+
+/**
+ * Light top nav (logo + title left, search/menu right) matching the
+ * reference homepage, readable over the pale hero in both modes.
+ */
+.VPNav,
+.VPNavBar {
+  background-color: #ffffff !important
+}
+.VPNavBar .title,
+.VPNavBarMenuLink,
+.VPNavBarMenuGroup .button,
+.VPNavBarSearchButton,
+.VPNavBarHamburger,
+.VPNavBarAppearance,
+.VPNavBarSocialLinks .VPSocialLink {
+  color: #1f2430 !important
+}
+.VPNavBar .divider-line {
+  background-color: rgba(31, 36, 48, 0.08) !important
+}
+.VPNavScreen {
+  background-color: #ffffff !important
+}
+.VPNavScreen .VPNavScreenMenuLink,
+.VPNavScreen .VPNavScreenMenuGroup .button {
+  color: #1f2430 !important
 }
