@@ -14,7 +14,7 @@ onMounted(async () => {
 
 <template>
   <p class="latest-release">
-    Latest release <strong>v1.5.7</strong> · 46.0 MB APK
+    Latest release <strong>v1.5.8</strong> · 46.0 MB APK
     <template v-if="count !== null">
       · <strong>{{ count.toLocaleString() }}</strong> APK downloads so far
     </template>

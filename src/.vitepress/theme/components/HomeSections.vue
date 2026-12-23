@@ -75,10 +75,10 @@ import { faq, plugins, steps } from '../data/site'
     <section class="home-section cta">
       <h2>Start reading tonight.</h2>
       <p>
-        Download Xenxz Novel Reader v1.5.7 (46.0 MB .apk), add your sources, and pick up your next chapter where you left off.
+        Download Xenxz Novel Reader v1.5.8 (46.0 MB .apk), add your sources, and pick up your next chapter where you left off.
       </p>
       <a class="cta-button" href="/api/download">
-        <IconDownload /> Download Xenxz Novel Reader v1.5.7
+        <IconDownload /> Download Xenxz Novel Reader v1.5.8
       </a>
       <p class="cta-note">
         Looking for an older build? <a href="/versions/">Old versions</a>

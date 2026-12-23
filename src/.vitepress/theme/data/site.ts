@@ -21,7 +21,7 @@ export const features = [
   {
     "icon": "globe",
     "title": "Built-in translation",
-    "description": "Translate chapters with 12 engines — Google ML Kit offline, Google Translate (Free), Gemini Nano, LibreTranslate, Free AI, or AI engines like Gemini, Claude, OpenAI, DeepSeek, OpenRouter, NVIDIA NIM and Ollama with your own key. Models load automatically, no model name to type. Novel and chapter titles, synopsis, genre, tags and the whole chapter list auto-translate with Google, translated chapters stay saved, and bulk translation (Next 5, Next 10, All or a custom From–To range) runs in the background Task Queue.",
+    "description": "Translate chapters with 12 engines — Google ML Kit offline, Google Translate (Free), Gemini Nano, LibreTranslate, Free AI, or AI engines like Gemini, Claude, OpenAI, DeepSeek, OpenRouter, NVIDIA NIM and Ollama with your own key. Models load automatically, no model name to type. Chapter auto-translate is off by default with an on/off switch in reader More. Novel and chapter titles, synopsis, genre, tags and the whole chapter list auto-translate with Google, translated chapters stay saved, and bulk translation (Next 5, Next 10, All or a custom From–To range) runs in the background Task Queue.",
     "order": 3
   },
   {
@@ -33,7 +33,7 @@ export const features = [
   {
     "icon": "apps",
     "title": "Library & downloads",
-    "description": "Sort and filter your library, multi-select, categories and history, a reading streak widget, novel-page download progress with pause and cancel, a Task Queue for downloads, backup and restore, a storage manager, and one-tap plugin updates with Update all.",
+    "description": "Premium Sort & filter for your library and chapter lists, multi-select, categories and history, a reading streak widget, novel-page download progress with pause and cancel, a Task Queue for downloads, backup and restore, a storage manager, and one-tap plugin updates with Update all.",
     "order": 5
   },
   {
@@ -64,14 +64,14 @@ export const features = [
 export const steps = [
   {
     "title": "Download the APK",
-    "description": "Tap a Download button on this page. You get Xenxz-Novel-Reader-v1.5.7.apk (46.0 MB) directly — no zip, no store.",
-    "command": "https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.5.7.apk",
+    "description": "Tap a Download button on this page. You get Xenxz-Novel-Reader-v1.5.8.apk (46.0 MB) directly — no zip, no store.",
+    "command": "https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.5.8.apk",
     "order": 0
   },
   {
     "title": "Install on Android",
     "description": "Open the downloaded .apk file and tap Install. If Android asks, allow installs from your browser first.",
-    "command": "Open Downloads, then Xenxz-Novel-Reader-v1.5.7.apk",
+    "command": "Open Downloads, then Xenxz-Novel-Reader-v1.5.8.apk",
     "order": 1
   },
   {
@@ -123,7 +123,7 @@ export const faq = [
   {
     "question": "How do I install Xenxz Novel Reader?",
     "order": 0,
-    "answer": "Download the .apk file from this page, open it on your Android phone, and tap Install. If Android asks, allow installs from your browser — that prompt is normal for apps installed outside an app store. The current release is v1.5.7 and the file is 46.0 MB."
+    "answer": "Download the .apk file from this page, open it on your Android phone, and tap Install. If Android asks, allow installs from your browser — that prompt is normal for apps installed outside an app store. The current release is v1.5.8 and the file is 46.0 MB."
   },
   {
     "question": "Where do novels come from?",
@@ -165,6 +165,20 @@ export const versions = [
   {
     "date": "23 December 2026",
     "features": [
+      "Chapter auto-translate is off by default: a chapter opens in the original, and reader More > Auto-translate chapter turns automatic translation on or off. Manual Translate applies to the current reading session only. Settings Translation also stays off by default on fresh installs.",
+      "Sort & filter premium redesign in Library and the chapter list, with gradient header and selected option cards.",
+      "Certificate fix: the public DigiCert TLS RSA4096 Root G5 is bundled beside your phone system certificates, so Parabaas and any other plugin site chaining to that root opens even when the phone trust store lacks it. Certificates are still fully verified.",
+      "About cleaned up and Details text arranged readable, with larger type and clear paragraph separation."
+    ],
+    "file": "Xenxz-Novel-Reader-v1.5.8.apk",
+    "latest": true,
+    "sizeBytes": 45978084,
+    "version": "1.5.8",
+    "versionCode": 59
+  },
+  {
+    "date": "23 December 2026",
+    "features": [
       "Built-in translation, rebuilt: 12 engines - Google ML Kit offline, Google Translate (Free), Gemini Nano offline, LibreTranslate and Free AI, plus AI engines Gemini, Claude, OpenAI, DeepSeek, OpenRouter, NVIDIA NIM and Ollama with your own API key. AI Integration loads the provider model list automatically, so there is no model name to type, with Test API and a custom translation prompt.",
       "Novel titles, chapter titles, synopsis, genre, tags and the whole chapter list auto-translate with Google. Translated chapters stay saved and reopen instantly, with Re-translate in reader More and a loading progress animation while translating.",
       "Bulk translation fixed: Next 5, Next 10, All or a custom From-To chapter range, running in the background in the Task Queue even if you leave the page.",
@@ -173,7 +187,7 @@ export const versions = [
       "Smooth everywhere: tab animation is always on and smooth, and lag is fixed across translation, Listen, Library, novel search and all scrolling."
     ],
     "file": "Xenxz-Novel-Reader-v1.5.7.apk",
-    "latest": true,
+    "latest": false,
     "sizeBytes": 45966832,
     "version": "1.5.7",
     "versionCode": 58
