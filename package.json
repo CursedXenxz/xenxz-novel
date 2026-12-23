@@ -19,7 +19,10 @@
   "dependencies": {
     "@astrojs/check": "^0.9.10",
     "@astrojs/sitemap": "^3.7.3",
+    "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.2.9",
+    "preline": "^5.1.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
     "yaml": "^2.9.1"
   },
@@ -30,10 +33,5 @@
     "vite": "^8.3.0",
     "wrangler": "^4.123.0"
   },
-  "lumos": {
-    "version": "0.0.3",
-    "commit": "1a8e1777ff072a3faeaebddcadb6ff80c6951c38",
-    "scaffolded": "2026-09-13"
-  },
-  "description": "Official website for Xenxz Novel Reader, built with the Landpack Astro template (MIT)."
+  "description": "Official website for Xenxz Novel Reader, built with Astro, Tailwind CSS and Preline (ScrewFast design, MIT)."
 }

@@ -7,9 +7,9 @@ books, themes, text-to-speech with downloadable offline AI voices, and built-in 
 Live site: https://xznreader.pages.dev
 APK download: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.5.7.apk
 
-Built with the [Landpack](https://github.com/lauroguedes/landpack) Astro
-template (MIT licence, see `LICENSE`) and Lumos for Astro. Template copyright
-and licence notices are preserved.
+Built with Astro, Tailwind CSS and Preline, following the
+[ScrewFast](https://github.com/mearashadowfax/ScrewFast) design (MIT licence,
+see `LICENSE`).
 
 ## Develop
 
@@ -106,6 +106,5 @@ repository: every push to `main` builds and deploys automatically.
 
 ## Credits
 
-- Landpack template by Lauro Guedes — MIT (see `LICENSE`)
-- Lumos for Astro by Timothy Ricks
-- Astro
+- ScrewFast template design by Emil Gulamov — MIT (see `LICENSE`)
+- Astro, Tailwind CSS and Preline

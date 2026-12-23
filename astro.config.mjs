@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig, fontProviders } from "astro/config";
 import sitemap from "@astrojs/sitemap";
+import tailwindcss from "@tailwindcss/vite";
 import { loadEnv } from "vite";
 const env = loadEnv(process.env.NODE_ENV || "production", process.cwd(), "PUBLIC_");
 import { isNoindexRoute } from "./src/utils/seo.ts";
@@ -8,6 +9,7 @@ import { isNoindexRoute } from "./src/utils/seo.ts";
 export default defineConfig({
   site: process.env.PUBLIC_SITE_URL || env.PUBLIC_SITE_URL || "https://xznreader.pages.dev",
   devToolbar: { enabled: false },
+  prefetch: true,
   integrations: [
     sitemap({
       filter: (page) => !isNoindexRoute(new URL(page).pathname),
@@ -29,5 +31,8 @@ export default defineConfig({
       },
     },
   ],
-  vite: { build: { cssTarget: "safari15.4" } },
+  vite: {
+    plugins: [tailwindcss()],
+    build: { cssTarget: "safari15.4" },
+  },
 });

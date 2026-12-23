@@ -1,7 +1,61 @@
-/* Cascade order, lowest priority first */
+@import "tailwindcss";
 
-@layer base, patterns, components, utilities;
+/* Preline UI (ScrewFast stack) */
+@source "../../node_modules/preline/dist/*.js";
+@import "../../node_modules/preline/variants.css";
 
-@import "./base.css" layer(base);
-@import "./patterns.css" layer(patterns);
-@import "./utilities.css" layer(utilities);
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-black: #000;
+  --color-white: #fff;
+  --color-neutral-50: oklch(0.985 0 0);
+  --color-neutral-100: oklch(0.97 0 0);
+  --color-neutral-200: oklch(0.922 0 0);
+  --color-neutral-300: oklch(0.87 0 0);
+  --color-neutral-400: oklch(0.708 0 0);
+  --color-neutral-500: oklch(0.556 0 0);
+  --color-neutral-600: oklch(0.439 0 0);
+  --color-neutral-700: oklch(0.371 0 0);
+  --color-neutral-800: oklch(0.269 0 0);
+  --color-neutral-900: oklch(0.205 0 0);
+  --color-neutral-950: oklch(0.145 0 0);
+  /* Xenxz purple accent on the ScrewFast neutral base */
+  --color-accent-50: oklch(0.977 0.014 308.299);
+  --color-accent-100: oklch(0.946 0.033 307.174);
+  --color-accent-200: oklch(0.902 0.063 306.703);
+  --color-accent-300: oklch(0.827 0.119 306.383);
+  --color-accent-400: oklch(0.714 0.203 305.504);
+  --color-accent-500: oklch(0.627 0.265 303.9);
+  --color-accent-600: oklch(0.558 0.288 302.321);
+  --color-accent-700: oklch(0.496 0.265 301.924);
+  --color-accent-800: oklch(0.438 0.218 303.724);
+  --color-accent-900: oklch(0.381 0.176 304.987);
+  --color-accent-950: oklch(0.291 0.149 302.717);
+  --color-yellow-400: oklch(0.852 0.199 91.936);
+  --color-yellow-500: oklch(0.795 0.184 86.047);
+  --font-sans: "Inter", ui-sans-system, system-ui, sans-serif;
+}
+
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-neutral-200, currentColor);
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: var(--font-sans);
+  }
+}
