@@ -252,3 +252,97 @@ main img {
   max-width: 100%
   height: auto
 }
+
+/**
+ * Hero: centered floating phone over a purple gradient, huge app
+ * name and tagline below it (Mihon homepage arrangement).
+ */
+.VPHero.has-image {
+  padding: calc(var(--vp-nav-height) + 2rem) 1.5rem 3.5rem
+  background: radial-gradient(ellipse 90% 65% at 50% 32%, #ddd6fe 0%, #ede9fe 45%, transparent 78%)
+}
+.dark .VPHero.has-image {
+  background: radial-gradient(ellipse 90% 65% at 50% 32%, #3b1470 0%, #1e0a3d 48%, transparent 78%)
+}
+.VPHero.has-image .container {
+  display: flex
+  flex-direction: column
+  align-items: center
+  text-align: center
+  max-width: 1152px
+  margin: 0 auto
+}
+.VPHero.has-image .image {
+  order: -1
+  min-height: 0
+  margin: 0 0 2rem
+  flex: none
+}
+.VPHero.has-image .image-container {
+  position: relative
+  width: min(290px, 70vw)
+  height: auto
+  margin: 0 auto
+  transform: none
+}
+.VPHero.has-image .image-bg {
+  display: none
+}
+.VPHero.has-image .image-src {
+  position: static
+  display: block
+  width: 100%
+  max-width: 100%
+  max-height: none
+  height: auto
+  transform: none
+  border-radius: 40px
+  border: 3px solid rgba(139, 92, 246, 0.55)
+  box-shadow: 0 30px 60px -18px rgba(76, 29, 149, 0.55), 0 12px 28px rgba(0, 0, 0, 0.35)
+}
+.VPHero.has-image .main {
+  width: 100%
+  max-width: 52rem
+  min-width: 0
+}
+.VPHero.has-image .name,
+.VPHero.has-image .text {
+  max-width: 100%
+  margin-left: auto
+  margin-right: auto
+  overflow-wrap: break-word
+}
+.VPHero.has-image .name {
+  font-size: clamp(2.5rem, 10.5vw, 5.25rem)
+  line-height: 1.05
+  letter-spacing: -0.02em
+  font-weight: 800
+}
+.VPHero.has-image .text {
+  margin-top: 0.75rem
+  font-size: clamp(1.85rem, 7.5vw, 3.4rem)
+  line-height: 1.12
+  letter-spacing: -0.02em
+  font-weight: 800
+}
+.VPHero.has-image .tagline {
+  max-width: 42rem
+  margin: 1.25rem auto 0
+  font-size: clamp(1rem, 3.6vw, 1.2rem)
+  line-height: 1.65
+}
+.VPHero.has-image .actions {
+  justify-content: center
+  flex-wrap: wrap
+}
+.VPHero.has-image .latest-release {
+  text-align: center
+}
+@media (min-width 960px) {
+  .VPHero.has-image {
+    padding-top: calc(var(--vp-nav-height) + 3rem)
+  }
+  .VPHero.has-image .image-container {
+    width: 320px
+  }
+}

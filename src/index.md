@@ -9,14 +9,14 @@ hero:
   tagline: Read from community plugin sources or your own local books, translate chapters, titles and tags, listen with downloadable offline AI voices, and keep your library on your device.
   image:
     alt: Xenxz Novel Reader library
-    src: /img/library.png
+    src: /img/library-phone.png
   actions:
     - theme: brand
       text: Download v1.5.7 APK
       link: /api/download
     - theme: alt
-      text: Plugins & repositories
-      link: /#plugins
+      text: Old versions
+      link: /versions/
 
 features:
   - title: "Plugin sources"
