@@ -112,6 +112,8 @@ async function submit() {
 }
 .reviews-grid {
   display: grid
+  min-width: 0
+  max-width: 100%
   gap: 1.5rem
   align-items: start
   margin-top: 1.5rem
@@ -200,3 +202,16 @@ async function submit() {
   color: var(--vp-c-text-3)
 }
 </style>
+
+.reviews-grid > *,
+.review-list > * {
+  min-width: 0
+}
+.review-form input,
+.review-form textarea {
+  box-sizing: border-box
+  max-width: 100%
+}
+.review-card p {
+  overflow-wrap: break-word
+}

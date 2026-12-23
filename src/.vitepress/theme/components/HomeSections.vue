@@ -72,9 +72,31 @@ import { faq, plugins } from '../data/site'
 
 <style lang="stylus">
 .home-sections {
+  width: 100%
   max-width: 1152px
+  min-width: 0
   margin: 0 auto
-  padding: 0 24px 4rem
+  padding: 0 0 4rem
+  box-sizing: border-box
+}
+.home-sections *,
+.home-sections *::before,
+.home-sections *::after {
+  box-sizing: border-box
+}
+.home-section {
+  min-width: 0
+  max-width: 100%
+}
+.screenshots > *,
+.plugin-grid > *,
+.faq-list > * {
+  min-width: 0
+}
+.home-section p,
+.home-section h2,
+.home-section h3 {
+  overflow-wrap: break-word
 }
 .home-section {
   padding: 2.5rem 0
@@ -88,6 +110,7 @@ import { faq, plugins } from '../data/site'
   }
 }
 .section-intro {
+  width: 100%
   max-width: 46rem
   color: var(--vp-c-text-2)
   line-height: 1.7
@@ -98,6 +121,8 @@ import { faq, plugins } from '../data/site'
   figure { margin: 0 }
   img {
     width: 100%
+    max-width: 100%
+    height: auto
     border-radius: 14px
     border: 1px solid var(--vp-c-divider)
   }
@@ -148,6 +173,8 @@ import { faq, plugins } from '../data/site'
 }
 .plugin-code {
   display: block
+  max-width: 100%
+  min-width: 0
   overflow-x: auto
   white-space: nowrap
   padding: 0.55rem 0.8rem
