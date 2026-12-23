@@ -61,26 +61,6 @@ export const features = [
     "order": 9
   }
 ] as const
-export const steps = [
-  {
-    "title": "Download the APK",
-    "description": "Tap a Download button on this page. You get Xenxz-Novel-Reader-v1.5.7.apk (46.0 MB) directly — no zip, no store.",
-    "command": "https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.5.7.apk",
-    "order": 0
-  },
-  {
-    "title": "Install on Android",
-    "description": "Open the downloaded .apk file and tap Install. If Android asks, allow installs from your browser first.",
-    "command": "Open Downloads, then Xenxz-Novel-Reader-v1.5.7.apk",
-    "order": 1
-  },
-  {
-    "title": "Add your sources",
-    "description": "The Cursed Bangla and official LNReader repositories are both pre-added. For more sources, open Settings, then Repositories, and paste a repository URL.",
-    "command": "https://raw.githubusercontent.com/CursedXenxz/cursed-bangla-plugins/plugins/.dist/plugins.min.json",
-    "order": 2
-  }
-] as const
 export const plugins = [
   {
     "title": "Cursed Bangla",
