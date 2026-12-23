@@ -232,3 +232,23 @@ main :where(h1, h2, h3, h4, h5, h6) + figure {
   margin-right: -8px
 }
 
+
+
+/**
+ * Mobile width guard: long code/URL boxes must never widen the page
+ * beyond the phone viewport (they scroll inside their own box).
+ */
+html,
+body {
+  overflow-x: clip
+}
+
+.vp-doc.container,
+.VPHome .container {
+  box-sizing: border-box
+}
+
+main img {
+  max-width: 100%
+  height: auto
+}

@@ -61,26 +61,6 @@ export const features = [
     "order": 9
   }
 ] as const
-export const steps = [
-  {
-    "title": "Download the APK",
-    "description": "Tap a Download button on this page. You get Xenxz-Novel-Reader-v1.5.8.apk (46.0 MB) directly — no zip, no store.",
-    "command": "https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.5.8.apk",
-    "order": 0
-  },
-  {
-    "title": "Install on Android",
-    "description": "Open the downloaded .apk file and tap Install. If Android asks, allow installs from your browser first.",
-    "command": "Open Downloads, then Xenxz-Novel-Reader-v1.5.8.apk",
-    "order": 1
-  },
-  {
-    "title": "Add your sources",
-    "description": "The Cursed Bangla and official LNReader repositories are both pre-added. For more sources, open Settings, then Repositories, and paste a repository URL.",
-    "command": "https://raw.githubusercontent.com/CursedXenxz/cursed-bangla-plugins/plugins/.dist/plugins.min.json",
-    "order": 2
-  }
-] as const
 export const plugins = [
   {
     "title": "Cursed Bangla",
@@ -95,28 +75,10 @@ export const plugins = [
     "title": "Official LNReader repo",
     "description": "The official LNReader plugin repository is pre-added next to Cursed Bangla. Its plugins run in Xenxz Novel Reader unchanged.",
     "language": "text",
-    "code": "Settings → Repositories (pre-added)",
+    "code": "https://raw.githubusercontent.com/LNReader/lnreader-plugins/plugins/v3.0.0/.dist/plugins.min.json",
     "href": "https://www.lnreader.app/plugins",
     "order": 1,
     "package": "Official plugin list"
-  },
-  {
-    "title": "Your own repository",
-    "description": "Any LNReader-format repository works. Paste its plugins.min.json URL, enable it, and its plugins appear in the install list. Disable a repository any time without losing installed plugins.",
-    "language": "text",
-    "code": "Settings → Repositories → Add repository → paste URL",
-    "href": "https://xznreader.pages.dev/#plugins",
-    "order": 2,
-    "package": "How repositories work"
-  },
-  {
-    "title": "Local books",
-    "description": "No plugin needed for books you already own. Import EPUB, PDF or MOBI files and read them fully offline, with the same themes, progress and TTS.",
-    "language": "text",
-    "code": "Library → add a local book (EPUB, PDF or MOBI)",
-    "href": "https://xznreader.pages.dev/#features",
-    "order": 3,
-    "package": "Reader features"
   }
 ] as const
 export const faq = [

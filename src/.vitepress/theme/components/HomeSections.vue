@@ -1,10 +1,10 @@
 <script setup lang="ts">
-// Home page sections below the hero/features: screenshots, install
-// steps, plugins & repositories, reviews, FAQ and the closing call to
+// Home page sections below the hero/features: screenshots,
+// plugins & repositories, reviews, FAQ and the closing call to
 // action. Content carried over from the previous design.
 import AddRepoButton from './AddRepoButton.vue'
 import Reviews from './Reviews.vue'
-import { faq, plugins, steps } from '../data/site'
+import { faq, plugins } from '../data/site'
 </script>
 
 <template>
@@ -20,23 +20,6 @@ import { faq, plugins, steps } from '../data/site'
       </figure>
     </section>
 
-    <section id="get-started" class="home-section">
-      <h2>Download. Install. Read.</h2>
-      <p class="section-intro">
-        Three steps from this page to your first chapter. The APK is hosted right here, so the download always matches the version shown on this site.
-      </p>
-      <ol class="steps">
-        <li v-for="(step, i) in steps" :key="step.title" class="step-card">
-          <span class="step-number">{{ i + 1 }}</span>
-          <h3>{{ step.title }}</h3>
-          <p>{{ step.description }}</p>
-          <code>{{ step.command }}</code>
-        </li>
-      </ol>
-      <p class="section-note">
-        Android may ask you to allow installs from your browser the first time you open the downloaded .apk file. That is normal for apps installed outside an app store — allow it for your browser, then tap Install.
-      </p>
-    </section>
 
     <section id="plugins" class="home-section">
       <h2>Plugins &amp; repositories</h2>
@@ -89,9 +72,31 @@ import { faq, plugins, steps } from '../data/site'
 
 <style lang="stylus">
 .home-sections {
+  width: 100%
   max-width: 1152px
+  min-width: 0
   margin: 0 auto
-  padding: 0 24px 4rem
+  padding: 0 0 4rem
+  box-sizing: border-box
+}
+.home-sections *,
+.home-sections *::before,
+.home-sections *::after {
+  box-sizing: border-box
+}
+.home-section {
+  min-width: 0
+  max-width: 100%
+}
+.screenshots > *,
+.plugin-grid > *,
+.faq-list > * {
+  min-width: 0
+}
+.home-section p,
+.home-section h2,
+.home-section h3 {
+  overflow-wrap: break-word
 }
 .home-section {
   padding: 2.5rem 0
@@ -105,13 +110,9 @@ import { faq, plugins, steps } from '../data/site'
   }
 }
 .section-intro {
+  width: 100%
   max-width: 46rem
   color: var(--vp-c-text-2)
-  line-height: 1.7
-}
-.section-note {
-  color: var(--vp-c-text-2)
-  font-size: 0.9rem
   line-height: 1.7
 }
 .screenshots {
@@ -120,6 +121,8 @@ import { faq, plugins, steps } from '../data/site'
   figure { margin: 0 }
   img {
     width: 100%
+    max-width: 100%
+    height: auto
     border-radius: 14px
     border: 1px solid var(--vp-c-divider)
   }
@@ -132,47 +135,6 @@ import { faq, plugins, steps } from '../data/site'
 }
 @media (min-width 768px) {
   .screenshots { grid-template-columns: 1fr 1fr }
-}
-.steps {
-  display: grid
-  gap: 1.25rem
-  margin: 1.5rem 0
-  padding: 0
-  list-style: none
-}
-@media (min-width 768px) {
-  .steps { grid-template-columns: repeat(3, 1fr) }
-}
-.step-card {
-  padding: 1.5rem
-  border: 1px solid var(--vp-c-divider)
-  border-radius: 14px
-  background: var(--vp-c-bg-soft)
-  h3 { margin: 0.9rem 0 0.5rem }
-  p {
-    color: var(--vp-c-text-2)
-    font-size: 0.9rem
-    line-height: 1.6
-  }
-  code {
-    display: block
-    overflow-x: auto
-    white-space: nowrap
-    padding: 0.55rem 0.8rem
-    border-radius: 8px
-    background: var(--vp-c-bg-alt)
-    font-size: 0.75rem
-  }
-}
-.step-number {
-  display: grid
-  width: 2.5rem
-  height: 2.5rem
-  place-items: center
-  border-radius: 50%
-  font-weight: 700
-  color: var(--vp-button-brand-text)
-  background: var(--vp-button-brand-bg)
 }
 .plugin-grid {
   display: grid
@@ -211,6 +173,8 @@ import { faq, plugins, steps } from '../data/site'
 }
 .plugin-code {
   display: block
+  max-width: 100%
+  min-width: 0
   overflow-x: auto
   white-space: nowrap
   padding: 0.55rem 0.8rem

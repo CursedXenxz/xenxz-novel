@@ -27,12 +27,16 @@ async function copy() {
 <style lang="stylus">
 .repo-row {
   display: flex
+  max-width: 100%
+  min-width: 0
   flex-wrap: wrap
   gap: 0.75rem
   align-items: center
   margin: 0.75rem 0
   code {
     flex: 1 1 16rem
+    min-width: 0
+    max-width: 100%
     overflow-x: auto
     white-space: nowrap
     padding: 0.55rem 0.8rem
@@ -65,3 +69,11 @@ async function copy() {
   }
 }
 </style>
+
+@media (max-width 640px) {
+  .repo-row code { flex-basis: 100% }
+  .action-button {
+    max-width: 100%
+    white-space: normal
+  }
+}
