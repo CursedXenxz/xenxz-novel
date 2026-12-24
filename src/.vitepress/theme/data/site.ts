@@ -85,7 +85,7 @@ export const faq = [
   {
     "question": "How do I install Xenxz Novel Reader?",
     "order": 0,
-    "answer": "Download the .apk file from this page, open it on your Android phone, and tap Install. If Android asks, allow installs from your browser — that prompt is normal for apps installed outside an app store. The current release is v1.5.8 and the file is 46.0 MB."
+    "answer": "Download the .apk file from this page, open it on your Android phone, and tap Install. If Android asks, allow installs from your browser — that prompt is normal for apps installed outside an app store. The current release is v1.6.0 and the file is 46.0 MB."
   },
   {
     "question": "Where do novels come from?",
@@ -127,13 +127,24 @@ export const versions = [
   {
     "date": "23 December 2026",
     "features": [
+      "Listen fix: the spoken paragraph stays centred in the middle of the screen and never moves over the top, even for large paragraphs, and highlighting no longer changes the text size or makes the chapter jump."
+    ],
+    "file": "Xenxz-Novel-Reader-v1.6.0.apk",
+    "latest": true,
+    "sizeBytes": 45978504,
+    "version": "1.6.0",
+    "versionCode": 61
+  },
+  {
+    "date": "23 December 2026",
+    "features": [
       "Chapter auto-translate is off by default: a chapter opens in the original, and reader More > Auto-translate chapter turns automatic translation on or off. Manual Translate applies to the current reading session only. Settings Translation also stays off by default on fresh installs.",
       "Sort & filter premium redesign in Library and the chapter list, with gradient header and selected option cards.",
       "Certificate fix: the public DigiCert TLS RSA4096 Root G5 is bundled beside your phone system certificates, so Parabaas and any other plugin site chaining to that root opens even when the phone trust store lacks it. Certificates are still fully verified.",
       "About cleaned up and Details text arranged readable, with larger type and clear paragraph separation."
     ],
     "file": "Xenxz-Novel-Reader-v1.5.8.apk",
-    "latest": true,
+    "latest": false,
     "sizeBytes": 45978084,
     "version": "1.5.8",
     "versionCode": 59

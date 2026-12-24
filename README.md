@@ -5,7 +5,7 @@ LNReader-compatible plugins and community sources, local EPUB/PDF/MOBI
 books, themes, text-to-speech with downloadable offline AI voices, and built-in translation.
 
 Live site: https://xznreader.pages.dev
-APK download: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.5.8.apk
+APK download: https://xznreader.pages.dev/download/Xenxz-Novel-Reader-v1.6.0.apk
 
 Built with VitePress on the [Mihon website](https://github.com/mihonapp/website)
 code (MPL-2.0 licence, see `LICENSE`), recolored purple-black with
@@ -33,7 +33,7 @@ npm run build
 
 ## APK hosting
 
-The release APK is served at `/download/Xenxz-Novel-Reader-v1.5.8.apk`.
+The release APK is served at `/download/Xenxz-Novel-Reader-v1.6.0.apk`.
 At 46.0 MB it exceeds the 25 MiB Cloudflare Pages asset limit, so it is
 stored as two halves in `public/download/parts/` and streamed back as one
 exact file by `functions/download/[[path]].js` (other `*.apk` files stay
