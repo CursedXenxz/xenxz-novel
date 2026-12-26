@@ -3,7 +3,7 @@ import type { DefaultTheme } from 'vitepress'
 // Adapted from the Mihon website navbar (MPL-2.0).
 const nav: DefaultTheme.NavItem[] = [
   {
-    text: 'Get v1.6.0',
+    text: 'Get v1.6.2',
     activeMatch: '^/*?(download|versions)/*?$',
     items: [
       { text: 'Download', link: '/download/' },

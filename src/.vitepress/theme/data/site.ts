@@ -85,7 +85,7 @@ export const faq = [
   {
     "question": "How do I install Xenxz Novel Reader?",
     "order": 0,
-    "answer": "Download the .apk file from this page, open it on your Android phone, and tap Install. If Android asks, allow installs from your browser — that prompt is normal for apps installed outside an app store. The current release is v1.6.0 and the file is 46.0 MB."
+    "answer": "Download the .apk file from this page, open it on your Android phone, and tap Install. If Android asks, allow installs from your browser — that prompt is normal for apps installed outside an app store. The current release is v1.6.2 and the file is 46.0 MB."
   },
   {
     "question": "Where do novels come from?",
@@ -125,15 +125,17 @@ export const faq = [
 ] as const
 export const versions = [
   {
-    "date": "23 December 2026",
+    "date": "25 December 2026",
     "features": [
-      "Listen fix: the spoken paragraph stays centred in the middle of the screen and never moves over the top, even for large paragraphs, and highlighting no longer changes the text size or makes the chapter jump."
+      "Crash fix: downloading chapters and starting Listen no longer crash the app.",
+      "Silent pronunciation fixed: leave Spoken as empty and Listen skips that word, phrase, sentence or symbol on every voice - screen text stays unchanged.",
+      "Listen fix: the spoken paragraph stays centred in the middle of the screen and never moves over the top."
     ],
-    "file": "Xenxz-Novel-Reader-v1.6.0.apk",
+    "file": "Xenxz-Novel-Reader-v1.6.2.apk",
     "latest": true,
-    "sizeBytes": 45978504,
-    "version": "1.6.0",
-    "versionCode": 61
+    "sizeBytes": 45976784,
+    "version": "1.6.2",
+    "versionCode": 63
   },
   {
     "date": "23 December 2026",

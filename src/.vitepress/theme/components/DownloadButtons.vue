@@ -23,7 +23,7 @@ import { IconAndroid, IconCalendarOutline, IconTagOutline } from '@iconify-prere
             <IconTagOutline aria-hidden="true" />
             <div class="release-detail-copy">
               <dt>Latest release:</dt>
-              <dd>v1.6.0</dd>
+              <dd>v1.6.2</dd>
             </div>
           </div>
           <div>
@@ -38,7 +38,7 @@ import { IconAndroid, IconCalendarOutline, IconTagOutline } from '@iconify-prere
           <a class="download-button primary" href="/api/download">
             <IconDownload />
             <span class="text">Xenxz Novel Reader</span>
-            <span class="version">v1.6.0 · 46.0 MB</span>
+            <span class="version">v1.6.2 · 46.0 MB</span>
           </a>
           <span class="release-action-note">
             <IconAndroid aria-hidden="true" />

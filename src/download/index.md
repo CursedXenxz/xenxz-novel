@@ -13,7 +13,7 @@ import DownloadButtons from '../.vitepress/theme/components/DownloadButtons.vue'
 
 ## Install
 
-1. Tap the Download button above. You get **Xenxz-Novel-Reader-v1.6.0.apk** (46.0 MB) directly — no zip, no store.
+1. Tap the Download button above. You get **Xenxz-Novel-Reader-v1.6.2.apk** (46.0 MB) directly — no zip, no store.
 2. Open the downloaded .apk file on your Android phone and tap **Install**. If Android asks, allow installs from your browser first — that prompt is normal for apps installed outside an app store.
 3. Add your sources. The Cursed Bangla and official LNReader repositories are both pre-added. For more sources, open Settings, then Repositories, and paste a repository URL.
 
