@@ -1,5 +1,5 @@
 // Counts each Download-button click in KV, then redirects to the .apk file.
-const APK_PATH = "/download/Xenxz-Novel-Reader-v1.6.2.apk";
+const APK_PATH = "/download/Xenxz-Novel-Reader-v1.6.3.apk";
 
 export async function onRequestGet({ env, request }) {
   try {

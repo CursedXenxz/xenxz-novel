@@ -7,9 +7,9 @@
 // body, which left phone browsers with no size/progress), HEAD support,
 // and single-range requests (206) so interrupted downloads can resume.
 const SPLIT = {
-  "Xenxz-Novel-Reader-v1.6.2.apk": {
-    parts: ["/download/parts/v1.6.2.part1", "/download/parts/v1.6.2.part2"],
-    size: 45976784,
+  "Xenxz-Novel-Reader-v1.6.3.apk": {
+    parts: ["/download/parts/v1.6.3.part1", "/download/parts/v1.6.3.part2"],
+    size: 45993672,
   },
   "Xenxz-Novel-Reader-v1.5.8.apk": {
     parts: ["/download/parts/v1.5.8.part1", "/download/parts/v1.5.8.part2"],

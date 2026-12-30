@@ -12,7 +12,7 @@ hero:
     src: /img/library-hero.png
   actions:
     - theme: brand
-      text: Download v1.6.2 APK
+      text: Download v1.6.3 APK
       link: /api/download
     - theme: alt
       text: Plugins & repositories
